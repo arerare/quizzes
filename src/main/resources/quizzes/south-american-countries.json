@@ -1,0 +1,70 @@
+{
+  "id": "south-american-countries",
+  "title": "Countries of South America",
+  "description": "Name every country in South America – each correct answer lights up on the map.",
+  "category": "Geography",
+  "defaultSeconds": 300,
+  "map": "south-america",
+  "items": [
+    {
+      "label": "ARG",
+      "answer": "Argentina",
+      "region": "ARG"
+    },
+    {
+      "label": "BOL",
+      "answer": "Bolivia",
+      "region": "BOL"
+    },
+    {
+      "label": "BRA",
+      "answer": "Brazil",
+      "region": "BRA"
+    },
+    {
+      "label": "CHL",
+      "answer": "Chile",
+      "region": "CHL"
+    },
+    {
+      "label": "COL",
+      "answer": "Colombia",
+      "region": "COL"
+    },
+    {
+      "label": "ECU",
+      "answer": "Ecuador",
+      "region": "ECU"
+    },
+    {
+      "label": "GUY",
+      "answer": "Guyana",
+      "region": "GUY"
+    },
+    {
+      "label": "PRY",
+      "answer": "Paraguay",
+      "region": "PRY"
+    },
+    {
+      "label": "PER",
+      "answer": "Peru",
+      "region": "PER"
+    },
+    {
+      "label": "SUR",
+      "answer": "Suriname",
+      "region": "SUR"
+    },
+    {
+      "label": "URY",
+      "answer": "Uruguay",
+      "region": "URY"
+    },
+    {
+      "label": "VEN",
+      "answer": "Venezuela",
+      "region": "VEN"
+    }
+  ]
+}

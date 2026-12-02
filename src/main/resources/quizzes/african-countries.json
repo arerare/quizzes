@@ -1,0 +1,304 @@
+{
+  "id": "african-countries",
+  "title": "Countries of Africa",
+  "description": "Name every country in Africa – each correct answer lights up on the map.",
+  "category": "Geography",
+  "defaultSeconds": 1500,
+  "map": "africa",
+  "items": [
+    {
+      "label": "DZA",
+      "answer": "Algeria",
+      "region": "DZA"
+    },
+    {
+      "label": "AGO",
+      "answer": "Angola",
+      "region": "AGO"
+    },
+    {
+      "label": "BEN",
+      "answer": "Benin",
+      "region": "BEN"
+    },
+    {
+      "label": "BWA",
+      "answer": "Botswana",
+      "region": "BWA"
+    },
+    {
+      "label": "BFA",
+      "answer": "Burkina Faso",
+      "region": "BFA"
+    },
+    {
+      "label": "BDI",
+      "answer": "Burundi",
+      "region": "BDI"
+    },
+    {
+      "label": "CMR",
+      "answer": "Cameroon",
+      "region": "CMR"
+    },
+    {
+      "label": "CPV",
+      "answer": "Cape Verde",
+      "aliases": [
+        "Cabo Verde"
+      ],
+      "region": "CPV"
+    },
+    {
+      "label": "CAF",
+      "answer": "Central African Republic",
+      "region": "CAF"
+    },
+    {
+      "label": "TCD",
+      "answer": "Chad",
+      "region": "TCD"
+    },
+    {
+      "label": "COM",
+      "answer": "Comoros",
+      "region": "COM"
+    },
+    {
+      "label": "COD",
+      "answer": "Democratic Republic of the Congo",
+      "aliases": [
+        "DR Congo",
+        "DRC",
+        "Congo-Kinshasa"
+      ],
+      "region": "COD"
+    },
+    {
+      "label": "DJI",
+      "answer": "Djibouti",
+      "region": "DJI"
+    },
+    {
+      "label": "EGY",
+      "answer": "Egypt",
+      "region": "EGY"
+    },
+    {
+      "label": "GNQ",
+      "answer": "Equatorial Guinea",
+      "region": "GNQ"
+    },
+    {
+      "label": "ERI",
+      "answer": "Eritrea",
+      "region": "ERI"
+    },
+    {
+      "label": "SWZ",
+      "answer": "Eswatini",
+      "aliases": [
+        "Swaziland"
+      ],
+      "region": "SWZ"
+    },
+    {
+      "label": "ETH",
+      "answer": "Ethiopia",
+      "region": "ETH"
+    },
+    {
+      "label": "GAB",
+      "answer": "Gabon",
+      "region": "GAB"
+    },
+    {
+      "label": "GMB",
+      "answer": "Gambia",
+      "aliases": [
+        "The Gambia"
+      ],
+      "region": "GMB"
+    },
+    {
+      "label": "GHA",
+      "answer": "Ghana",
+      "region": "GHA"
+    },
+    {
+      "label": "GIN",
+      "answer": "Guinea",
+      "region": "GIN"
+    },
+    {
+      "label": "GNB",
+      "answer": "Guinea-Bissau",
+      "region": "GNB"
+    },
+    {
+      "label": "CIV",
+      "answer": "Ivory Coast",
+      "aliases": [
+        "Côte d'Ivoire"
+      ],
+      "region": "CIV"
+    },
+    {
+      "label": "KEN",
+      "answer": "Kenya",
+      "region": "KEN"
+    },
+    {
+      "label": "LSO",
+      "answer": "Lesotho",
+      "region": "LSO"
+    },
+    {
+      "label": "LBR",
+      "answer": "Liberia",
+      "region": "LBR"
+    },
+    {
+      "label": "LBY",
+      "answer": "Libya",
+      "region": "LBY"
+    },
+    {
+      "label": "MDG",
+      "answer": "Madagascar",
+      "region": "MDG"
+    },
+    {
+      "label": "MWI",
+      "answer": "Malawi",
+      "region": "MWI"
+    },
+    {
+      "label": "MLI",
+      "answer": "Mali",
+      "region": "MLI"
+    },
+    {
+      "label": "MRT",
+      "answer": "Mauritania",
+      "region": "MRT"
+    },
+    {
+      "label": "MUS",
+      "answer": "Mauritius",
+      "region": "MUS"
+    },
+    {
+      "label": "MAR",
+      "answer": "Morocco",
+      "region": "MAR"
+    },
+    {
+      "label": "MOZ",
+      "answer": "Mozambique",
+      "region": "MOZ"
+    },
+    {
+      "label": "NAM",
+      "answer": "Namibia",
+      "region": "NAM"
+    },
+    {
+      "label": "NER",
+      "answer": "Niger",
+      "region": "NER"
+    },
+    {
+      "label": "NGA",
+      "answer": "Nigeria",
+      "region": "NGA"
+    },
+    {
+      "label": "COG",
+      "answer": "Republic of the Congo",
+      "aliases": [
+        "Congo",
+        "Congo-Brazzaville"
+      ],
+      "region": "COG"
+    },
+    {
+      "label": "RWA",
+      "answer": "Rwanda",
+      "region": "RWA"
+    },
+    {
+      "label": "STP",
+      "answer": "Sao Tome and Principe",
+      "aliases": [
+        "São Tomé and Príncipe"
+      ],
+      "region": "STP"
+    },
+    {
+      "label": "SEN",
+      "answer": "Senegal",
+      "region": "SEN"
+    },
+    {
+      "label": "SYC",
+      "answer": "Seychelles",
+      "region": "SYC"
+    },
+    {
+      "label": "SLE",
+      "answer": "Sierra Leone",
+      "region": "SLE"
+    },
+    {
+      "label": "SOM",
+      "answer": "Somalia",
+      "region": "SOM"
+    },
+    {
+      "label": "ZAF",
+      "answer": "South Africa",
+      "region": "ZAF"
+    },
+    {
+      "label": "SDS",
+      "answer": "South Sudan",
+      "region": "SDS"
+    },
+    {
+      "label": "SDN",
+      "answer": "Sudan",
+      "region": "SDN"
+    },
+    {
+      "label": "TZA",
+      "answer": "Tanzania",
+      "region": "TZA"
+    },
+    {
+      "label": "TGO",
+      "answer": "Togo",
+      "region": "TGO"
+    },
+    {
+      "label": "TUN",
+      "answer": "Tunisia",
+      "region": "TUN"
+    },
+    {
+      "label": "UGA",
+      "answer": "Uganda",
+      "region": "UGA"
+    },
+    {
+      "label": "ZMB",
+      "answer": "Zambia",
+      "region": "ZMB"
+    },
+    {
+      "label": "ZWE",
+      "answer": "Zimbabwe",
+      "region": "ZWE"
+    }
+  ]
+}

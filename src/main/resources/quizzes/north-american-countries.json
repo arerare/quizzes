@@ -1,0 +1,142 @@
+{
+  "id": "north-american-countries",
+  "title": "Countries of North America",
+  "description": "Name every country in North America – each correct answer lights up on the map.",
+  "category": "Geography",
+  "defaultSeconds": 900,
+  "map": "north-america",
+  "items": [
+    {
+      "label": "ATG",
+      "answer": "Antigua and Barbuda",
+      "region": "ATG"
+    },
+    {
+      "label": "BHS",
+      "answer": "Bahamas",
+      "aliases": [
+        "The Bahamas"
+      ],
+      "region": "BHS"
+    },
+    {
+      "label": "BRB",
+      "answer": "Barbados",
+      "region": "BRB"
+    },
+    {
+      "label": "BLZ",
+      "answer": "Belize",
+      "region": "BLZ"
+    },
+    {
+      "label": "CAN",
+      "answer": "Canada",
+      "region": "CAN"
+    },
+    {
+      "label": "CRI",
+      "answer": "Costa Rica",
+      "region": "CRI"
+    },
+    {
+      "label": "CUB",
+      "answer": "Cuba",
+      "region": "CUB"
+    },
+    {
+      "label": "DMA",
+      "answer": "Dominica",
+      "region": "DMA"
+    },
+    {
+      "label": "DOM",
+      "answer": "Dominican Republic",
+      "region": "DOM"
+    },
+    {
+      "label": "SLV",
+      "answer": "El Salvador",
+      "region": "SLV"
+    },
+    {
+      "label": "GRD",
+      "answer": "Grenada",
+      "region": "GRD"
+    },
+    {
+      "label": "GTM",
+      "answer": "Guatemala",
+      "region": "GTM"
+    },
+    {
+      "label": "HTI",
+      "answer": "Haiti",
+      "region": "HTI"
+    },
+    {
+      "label": "HND",
+      "answer": "Honduras",
+      "region": "HND"
+    },
+    {
+      "label": "JAM",
+      "answer": "Jamaica",
+      "region": "JAM"
+    },
+    {
+      "label": "MEX",
+      "answer": "Mexico",
+      "region": "MEX"
+    },
+    {
+      "label": "NIC",
+      "answer": "Nicaragua",
+      "region": "NIC"
+    },
+    {
+      "label": "PAN",
+      "answer": "Panama",
+      "region": "PAN"
+    },
+    {
+      "label": "KNA",
+      "answer": "Saint Kitts and Nevis",
+      "aliases": [
+        "St Kitts and Nevis",
+        "St Kitts"
+      ],
+      "region": "KNA"
+    },
+    {
+      "label": "LCA",
+      "answer": "Saint Lucia",
+      "region": "LCA"
+    },
+    {
+      "label": "VCT",
+      "answer": "Saint Vincent and the Grenadines",
+      "aliases": [
+        "St Vincent",
+        "Saint Vincent"
+      ],
+      "region": "VCT"
+    },
+    {
+      "label": "TTO",
+      "answer": "Trinidad and Tobago",
+      "region": "TTO"
+    },
+    {
+      "label": "USA",
+      "answer": "United States",
+      "aliases": [
+        "USA",
+        "US",
+        "America",
+        "United States of America"
+      ],
+      "region": "USA"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "nordic-capitals",
+  "title": "Nordic capitals",
+  "description": "Name the capital of each Nordic country.",
+  "category": "Geography",
+  "defaultSeconds": 120,
+  "items": [
+    {
+      "label": "Norway",
+      "answer": "Oslo"
+    },
+    {
+      "label": "Sweden",
+      "answer": "Stockholm"
+    },
+    {
+      "label": "Denmark",
+      "answer": "Copenhagen",
+      "aliases": [
+        "København"
+      ]
+    },
+    {
+      "label": "Finland",
+      "answer": "Helsinki"
+    },
+    {
+      "label": "Iceland",
+      "answer": "Reykjavik",
+      "aliases": [
+        "Reykjavík"
+      ]
+    }
+  ]
+}

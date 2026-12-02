@@ -1,0 +1,1077 @@
+{
+  "id": "world-countries",
+  "title": "Countries of the World",
+  "description": "Name every country in the world – each correct answer lights up on the map.",
+  "category": "Geography",
+  "defaultSeconds": 2700,
+  "map": "world",
+  "items": [
+    {
+      "label": "AFG",
+      "answer": "Afghanistan",
+      "region": "AFG"
+    },
+    {
+      "label": "ALB",
+      "answer": "Albania",
+      "region": "ALB"
+    },
+    {
+      "label": "DZA",
+      "answer": "Algeria",
+      "region": "DZA"
+    },
+    {
+      "label": "AND",
+      "answer": "Andorra",
+      "region": "AND"
+    },
+    {
+      "label": "AGO",
+      "answer": "Angola",
+      "region": "AGO"
+    },
+    {
+      "label": "ATG",
+      "answer": "Antigua and Barbuda",
+      "region": "ATG"
+    },
+    {
+      "label": "ARG",
+      "answer": "Argentina",
+      "region": "ARG"
+    },
+    {
+      "label": "ARM",
+      "answer": "Armenia",
+      "region": "ARM"
+    },
+    {
+      "label": "AUS",
+      "answer": "Australia",
+      "region": "AUS"
+    },
+    {
+      "label": "AUT",
+      "answer": "Austria",
+      "region": "AUT"
+    },
+    {
+      "label": "AZE",
+      "answer": "Azerbaijan",
+      "region": "AZE"
+    },
+    {
+      "label": "BHS",
+      "answer": "Bahamas",
+      "aliases": [
+        "The Bahamas"
+      ],
+      "region": "BHS"
+    },
+    {
+      "label": "BHR",
+      "answer": "Bahrain",
+      "region": "BHR"
+    },
+    {
+      "label": "BGD",
+      "answer": "Bangladesh",
+      "region": "BGD"
+    },
+    {
+      "label": "BRB",
+      "answer": "Barbados",
+      "region": "BRB"
+    },
+    {
+      "label": "BLR",
+      "answer": "Belarus",
+      "region": "BLR"
+    },
+    {
+      "label": "BEL",
+      "answer": "Belgium",
+      "region": "BEL"
+    },
+    {
+      "label": "BLZ",
+      "answer": "Belize",
+      "region": "BLZ"
+    },
+    {
+      "label": "BEN",
+      "answer": "Benin",
+      "region": "BEN"
+    },
+    {
+      "label": "BTN",
+      "answer": "Bhutan",
+      "region": "BTN"
+    },
+    {
+      "label": "BOL",
+      "answer": "Bolivia",
+      "region": "BOL"
+    },
+    {
+      "label": "BIH",
+      "answer": "Bosnia and Herzegovina",
+      "aliases": [
+        "Bosnia",
+        "Bosnia Herzegovina"
+      ],
+      "region": "BIH"
+    },
+    {
+      "label": "BWA",
+      "answer": "Botswana",
+      "region": "BWA"
+    },
+    {
+      "label": "BRA",
+      "answer": "Brazil",
+      "region": "BRA"
+    },
+    {
+      "label": "BRN",
+      "answer": "Brunei",
+      "region": "BRN"
+    },
+    {
+      "label": "BGR",
+      "answer": "Bulgaria",
+      "region": "BGR"
+    },
+    {
+      "label": "BFA",
+      "answer": "Burkina Faso",
+      "region": "BFA"
+    },
+    {
+      "label": "BDI",
+      "answer": "Burundi",
+      "region": "BDI"
+    },
+    {
+      "label": "KHM",
+      "answer": "Cambodia",
+      "region": "KHM"
+    },
+    {
+      "label": "CMR",
+      "answer": "Cameroon",
+      "region": "CMR"
+    },
+    {
+      "label": "CAN",
+      "answer": "Canada",
+      "region": "CAN"
+    },
+    {
+      "label": "CPV",
+      "answer": "Cape Verde",
+      "aliases": [
+        "Cabo Verde"
+      ],
+      "region": "CPV"
+    },
+    {
+      "label": "CAF",
+      "answer": "Central African Republic",
+      "region": "CAF"
+    },
+    {
+      "label": "TCD",
+      "answer": "Chad",
+      "region": "TCD"
+    },
+    {
+      "label": "CHL",
+      "answer": "Chile",
+      "region": "CHL"
+    },
+    {
+      "label": "CHN",
+      "answer": "China",
+      "region": "CHN"
+    },
+    {
+      "label": "COL",
+      "answer": "Colombia",
+      "region": "COL"
+    },
+    {
+      "label": "COM",
+      "answer": "Comoros",
+      "region": "COM"
+    },
+    {
+      "label": "CRI",
+      "answer": "Costa Rica",
+      "region": "CRI"
+    },
+    {
+      "label": "HRV",
+      "answer": "Croatia",
+      "region": "HRV"
+    },
+    {
+      "label": "CUB",
+      "answer": "Cuba",
+      "region": "CUB"
+    },
+    {
+      "label": "CYP",
+      "answer": "Cyprus",
+      "region": "CYP"
+    },
+    {
+      "label": "CZE",
+      "answer": "Czechia",
+      "aliases": [
+        "Czech Republic"
+      ],
+      "region": "CZE"
+    },
+    {
+      "label": "COD",
+      "answer": "Democratic Republic of the Congo",
+      "aliases": [
+        "DR Congo",
+        "DRC",
+        "Congo-Kinshasa"
+      ],
+      "region": "COD"
+    },
+    {
+      "label": "DNK",
+      "answer": "Denmark",
+      "region": "DNK"
+    },
+    {
+      "label": "DJI",
+      "answer": "Djibouti",
+      "region": "DJI"
+    },
+    {
+      "label": "DMA",
+      "answer": "Dominica",
+      "region": "DMA"
+    },
+    {
+      "label": "DOM",
+      "answer": "Dominican Republic",
+      "region": "DOM"
+    },
+    {
+      "label": "ECU",
+      "answer": "Ecuador",
+      "region": "ECU"
+    },
+    {
+      "label": "EGY",
+      "answer": "Egypt",
+      "region": "EGY"
+    },
+    {
+      "label": "SLV",
+      "answer": "El Salvador",
+      "region": "SLV"
+    },
+    {
+      "label": "GNQ",
+      "answer": "Equatorial Guinea",
+      "region": "GNQ"
+    },
+    {
+      "label": "ERI",
+      "answer": "Eritrea",
+      "region": "ERI"
+    },
+    {
+      "label": "EST",
+      "answer": "Estonia",
+      "region": "EST"
+    },
+    {
+      "label": "SWZ",
+      "answer": "Eswatini",
+      "aliases": [
+        "Swaziland"
+      ],
+      "region": "SWZ"
+    },
+    {
+      "label": "ETH",
+      "answer": "Ethiopia",
+      "region": "ETH"
+    },
+    {
+      "label": "FJI",
+      "answer": "Fiji",
+      "region": "FJI"
+    },
+    {
+      "label": "FIN",
+      "answer": "Finland",
+      "region": "FIN"
+    },
+    {
+      "label": "FRA",
+      "answer": "France",
+      "region": "FRA"
+    },
+    {
+      "label": "GAB",
+      "answer": "Gabon",
+      "region": "GAB"
+    },
+    {
+      "label": "GMB",
+      "answer": "Gambia",
+      "aliases": [
+        "The Gambia"
+      ],
+      "region": "GMB"
+    },
+    {
+      "label": "GEO",
+      "answer": "Georgia",
+      "region": "GEO"
+    },
+    {
+      "label": "DEU",
+      "answer": "Germany",
+      "region": "DEU"
+    },
+    {
+      "label": "GHA",
+      "answer": "Ghana",
+      "region": "GHA"
+    },
+    {
+      "label": "GRC",
+      "answer": "Greece",
+      "region": "GRC"
+    },
+    {
+      "label": "GRD",
+      "answer": "Grenada",
+      "region": "GRD"
+    },
+    {
+      "label": "GTM",
+      "answer": "Guatemala",
+      "region": "GTM"
+    },
+    {
+      "label": "GIN",
+      "answer": "Guinea",
+      "region": "GIN"
+    },
+    {
+      "label": "GNB",
+      "answer": "Guinea-Bissau",
+      "region": "GNB"
+    },
+    {
+      "label": "GUY",
+      "answer": "Guyana",
+      "region": "GUY"
+    },
+    {
+      "label": "HTI",
+      "answer": "Haiti",
+      "region": "HTI"
+    },
+    {
+      "label": "HND",
+      "answer": "Honduras",
+      "region": "HND"
+    },
+    {
+      "label": "HUN",
+      "answer": "Hungary",
+      "region": "HUN"
+    },
+    {
+      "label": "ISL",
+      "answer": "Iceland",
+      "region": "ISL"
+    },
+    {
+      "label": "IND",
+      "answer": "India",
+      "region": "IND"
+    },
+    {
+      "label": "IDN",
+      "answer": "Indonesia",
+      "region": "IDN"
+    },
+    {
+      "label": "IRN",
+      "answer": "Iran",
+      "region": "IRN"
+    },
+    {
+      "label": "IRQ",
+      "answer": "Iraq",
+      "region": "IRQ"
+    },
+    {
+      "label": "IRL",
+      "answer": "Ireland",
+      "region": "IRL"
+    },
+    {
+      "label": "ISR",
+      "answer": "Israel",
+      "region": "ISR"
+    },
+    {
+      "label": "ITA",
+      "answer": "Italy",
+      "region": "ITA"
+    },
+    {
+      "label": "CIV",
+      "answer": "Ivory Coast",
+      "aliases": [
+        "Côte d'Ivoire"
+      ],
+      "region": "CIV"
+    },
+    {
+      "label": "JAM",
+      "answer": "Jamaica",
+      "region": "JAM"
+    },
+    {
+      "label": "JPN",
+      "answer": "Japan",
+      "region": "JPN"
+    },
+    {
+      "label": "JOR",
+      "answer": "Jordan",
+      "region": "JOR"
+    },
+    {
+      "label": "KAZ",
+      "answer": "Kazakhstan",
+      "region": "KAZ"
+    },
+    {
+      "label": "KEN",
+      "answer": "Kenya",
+      "region": "KEN"
+    },
+    {
+      "label": "KIR",
+      "answer": "Kiribati",
+      "region": "KIR"
+    },
+    {
+      "label": "KOS",
+      "answer": "Kosovo",
+      "region": "KOS"
+    },
+    {
+      "label": "KWT",
+      "answer": "Kuwait",
+      "region": "KWT"
+    },
+    {
+      "label": "KGZ",
+      "answer": "Kyrgyzstan",
+      "region": "KGZ"
+    },
+    {
+      "label": "LAO",
+      "answer": "Laos",
+      "region": "LAO"
+    },
+    {
+      "label": "LVA",
+      "answer": "Latvia",
+      "region": "LVA"
+    },
+    {
+      "label": "LBN",
+      "answer": "Lebanon",
+      "region": "LBN"
+    },
+    {
+      "label": "LSO",
+      "answer": "Lesotho",
+      "region": "LSO"
+    },
+    {
+      "label": "LBR",
+      "answer": "Liberia",
+      "region": "LBR"
+    },
+    {
+      "label": "LBY",
+      "answer": "Libya",
+      "region": "LBY"
+    },
+    {
+      "label": "LIE",
+      "answer": "Liechtenstein",
+      "region": "LIE"
+    },
+    {
+      "label": "LTU",
+      "answer": "Lithuania",
+      "region": "LTU"
+    },
+    {
+      "label": "LUX",
+      "answer": "Luxembourg",
+      "region": "LUX"
+    },
+    {
+      "label": "MDG",
+      "answer": "Madagascar",
+      "region": "MDG"
+    },
+    {
+      "label": "MWI",
+      "answer": "Malawi",
+      "region": "MWI"
+    },
+    {
+      "label": "MYS",
+      "answer": "Malaysia",
+      "region": "MYS"
+    },
+    {
+      "label": "MDV",
+      "answer": "Maldives",
+      "region": "MDV"
+    },
+    {
+      "label": "MLI",
+      "answer": "Mali",
+      "region": "MLI"
+    },
+    {
+      "label": "MLT",
+      "answer": "Malta",
+      "region": "MLT"
+    },
+    {
+      "label": "MHL",
+      "answer": "Marshall Islands",
+      "region": "MHL"
+    },
+    {
+      "label": "MRT",
+      "answer": "Mauritania",
+      "region": "MRT"
+    },
+    {
+      "label": "MUS",
+      "answer": "Mauritius",
+      "region": "MUS"
+    },
+    {
+      "label": "MEX",
+      "answer": "Mexico",
+      "region": "MEX"
+    },
+    {
+      "label": "FSM",
+      "answer": "Micronesia",
+      "aliases": [
+        "Federated States of Micronesia"
+      ],
+      "region": "FSM"
+    },
+    {
+      "label": "MDA",
+      "answer": "Moldova",
+      "region": "MDA"
+    },
+    {
+      "label": "MCO",
+      "answer": "Monaco",
+      "region": "MCO"
+    },
+    {
+      "label": "MNG",
+      "answer": "Mongolia",
+      "region": "MNG"
+    },
+    {
+      "label": "MNE",
+      "answer": "Montenegro",
+      "region": "MNE"
+    },
+    {
+      "label": "MAR",
+      "answer": "Morocco",
+      "region": "MAR"
+    },
+    {
+      "label": "MOZ",
+      "answer": "Mozambique",
+      "region": "MOZ"
+    },
+    {
+      "label": "MMR",
+      "answer": "Myanmar",
+      "aliases": [
+        "Burma"
+      ],
+      "region": "MMR"
+    },
+    {
+      "label": "NAM",
+      "answer": "Namibia",
+      "region": "NAM"
+    },
+    {
+      "label": "NRU",
+      "answer": "Nauru",
+      "region": "NRU"
+    },
+    {
+      "label": "NPL",
+      "answer": "Nepal",
+      "region": "NPL"
+    },
+    {
+      "label": "NLD",
+      "answer": "Netherlands",
+      "aliases": [
+        "Holland"
+      ],
+      "region": "NLD"
+    },
+    {
+      "label": "NZL",
+      "answer": "New Zealand",
+      "region": "NZL"
+    },
+    {
+      "label": "NIC",
+      "answer": "Nicaragua",
+      "region": "NIC"
+    },
+    {
+      "label": "NER",
+      "answer": "Niger",
+      "region": "NER"
+    },
+    {
+      "label": "NGA",
+      "answer": "Nigeria",
+      "region": "NGA"
+    },
+    {
+      "label": "PRK",
+      "answer": "North Korea",
+      "region": "PRK"
+    },
+    {
+      "label": "MKD",
+      "answer": "North Macedonia",
+      "aliases": [
+        "Macedonia"
+      ],
+      "region": "MKD"
+    },
+    {
+      "label": "NOR",
+      "answer": "Norway",
+      "region": "NOR"
+    },
+    {
+      "label": "OMN",
+      "answer": "Oman",
+      "region": "OMN"
+    },
+    {
+      "label": "PAK",
+      "answer": "Pakistan",
+      "region": "PAK"
+    },
+    {
+      "label": "PLW",
+      "answer": "Palau",
+      "region": "PLW"
+    },
+    {
+      "label": "PSX",
+      "answer": "Palestine",
+      "region": "PSX"
+    },
+    {
+      "label": "PAN",
+      "answer": "Panama",
+      "region": "PAN"
+    },
+    {
+      "label": "PNG",
+      "answer": "Papua New Guinea",
+      "region": "PNG"
+    },
+    {
+      "label": "PRY",
+      "answer": "Paraguay",
+      "region": "PRY"
+    },
+    {
+      "label": "PER",
+      "answer": "Peru",
+      "region": "PER"
+    },
+    {
+      "label": "PHL",
+      "answer": "Philippines",
+      "region": "PHL"
+    },
+    {
+      "label": "POL",
+      "answer": "Poland",
+      "region": "POL"
+    },
+    {
+      "label": "PRT",
+      "answer": "Portugal",
+      "region": "PRT"
+    },
+    {
+      "label": "QAT",
+      "answer": "Qatar",
+      "region": "QAT"
+    },
+    {
+      "label": "COG",
+      "answer": "Republic of the Congo",
+      "aliases": [
+        "Congo",
+        "Congo-Brazzaville"
+      ],
+      "region": "COG"
+    },
+    {
+      "label": "ROU",
+      "answer": "Romania",
+      "region": "ROU"
+    },
+    {
+      "label": "RUS",
+      "answer": "Russia",
+      "region": "RUS"
+    },
+    {
+      "label": "RWA",
+      "answer": "Rwanda",
+      "region": "RWA"
+    },
+    {
+      "label": "KNA",
+      "answer": "Saint Kitts and Nevis",
+      "aliases": [
+        "St Kitts and Nevis",
+        "St Kitts"
+      ],
+      "region": "KNA"
+    },
+    {
+      "label": "LCA",
+      "answer": "Saint Lucia",
+      "region": "LCA"
+    },
+    {
+      "label": "VCT",
+      "answer": "Saint Vincent and the Grenadines",
+      "aliases": [
+        "St Vincent",
+        "Saint Vincent"
+      ],
+      "region": "VCT"
+    },
+    {
+      "label": "WSM",
+      "answer": "Samoa",
+      "region": "WSM"
+    },
+    {
+      "label": "SMR",
+      "answer": "San Marino",
+      "region": "SMR"
+    },
+    {
+      "label": "STP",
+      "answer": "Sao Tome and Principe",
+      "aliases": [
+        "São Tomé and Príncipe"
+      ],
+      "region": "STP"
+    },
+    {
+      "label": "SAU",
+      "answer": "Saudi Arabia",
+      "region": "SAU"
+    },
+    {
+      "label": "SEN",
+      "answer": "Senegal",
+      "region": "SEN"
+    },
+    {
+      "label": "SRB",
+      "answer": "Serbia",
+      "region": "SRB"
+    },
+    {
+      "label": "SYC",
+      "answer": "Seychelles",
+      "region": "SYC"
+    },
+    {
+      "label": "SLE",
+      "answer": "Sierra Leone",
+      "region": "SLE"
+    },
+    {
+      "label": "SGP",
+      "answer": "Singapore",
+      "region": "SGP"
+    },
+    {
+      "label": "SVK",
+      "answer": "Slovakia",
+      "region": "SVK"
+    },
+    {
+      "label": "SVN",
+      "answer": "Slovenia",
+      "region": "SVN"
+    },
+    {
+      "label": "SLB",
+      "answer": "Solomon Islands",
+      "region": "SLB"
+    },
+    {
+      "label": "SOM",
+      "answer": "Somalia",
+      "region": "SOM"
+    },
+    {
+      "label": "ZAF",
+      "answer": "South Africa",
+      "region": "ZAF"
+    },
+    {
+      "label": "KOR",
+      "answer": "South Korea",
+      "aliases": [
+        "Republic of Korea"
+      ],
+      "region": "KOR"
+    },
+    {
+      "label": "SDS",
+      "answer": "South Sudan",
+      "region": "SDS"
+    },
+    {
+      "label": "ESP",
+      "answer": "Spain",
+      "region": "ESP"
+    },
+    {
+      "label": "LKA",
+      "answer": "Sri Lanka",
+      "region": "LKA"
+    },
+    {
+      "label": "SDN",
+      "answer": "Sudan",
+      "region": "SDN"
+    },
+    {
+      "label": "SUR",
+      "answer": "Suriname",
+      "region": "SUR"
+    },
+    {
+      "label": "SWE",
+      "answer": "Sweden",
+      "region": "SWE"
+    },
+    {
+      "label": "CHE",
+      "answer": "Switzerland",
+      "region": "CHE"
+    },
+    {
+      "label": "SYR",
+      "answer": "Syria",
+      "region": "SYR"
+    },
+    {
+      "label": "TWN",
+      "answer": "Taiwan",
+      "region": "TWN"
+    },
+    {
+      "label": "TJK",
+      "answer": "Tajikistan",
+      "region": "TJK"
+    },
+    {
+      "label": "TZA",
+      "answer": "Tanzania",
+      "region": "TZA"
+    },
+    {
+      "label": "THA",
+      "answer": "Thailand",
+      "region": "THA"
+    },
+    {
+      "label": "TLS",
+      "answer": "Timor-Leste",
+      "aliases": [
+        "East Timor"
+      ],
+      "region": "TLS"
+    },
+    {
+      "label": "TGO",
+      "answer": "Togo",
+      "region": "TGO"
+    },
+    {
+      "label": "TON",
+      "answer": "Tonga",
+      "region": "TON"
+    },
+    {
+      "label": "TTO",
+      "answer": "Trinidad and Tobago",
+      "region": "TTO"
+    },
+    {
+      "label": "TUN",
+      "answer": "Tunisia",
+      "region": "TUN"
+    },
+    {
+      "label": "TUR",
+      "answer": "Turkey",
+      "aliases": [
+        "Türkiye"
+      ],
+      "region": "TUR"
+    },
+    {
+      "label": "TKM",
+      "answer": "Turkmenistan",
+      "region": "TKM"
+    },
+    {
+      "label": "TUV",
+      "answer": "Tuvalu",
+      "region": "TUV"
+    },
+    {
+      "label": "UGA",
+      "answer": "Uganda",
+      "region": "UGA"
+    },
+    {
+      "label": "UKR",
+      "answer": "Ukraine",
+      "region": "UKR"
+    },
+    {
+      "label": "ARE",
+      "answer": "United Arab Emirates",
+      "aliases": [
+        "UAE"
+      ],
+      "region": "ARE"
+    },
+    {
+      "label": "GBR",
+      "answer": "United Kingdom",
+      "aliases": [
+        "UK",
+        "Great Britain",
+        "Britain",
+        "England"
+      ],
+      "region": "GBR"
+    },
+    {
+      "label": "USA",
+      "answer": "United States",
+      "aliases": [
+        "USA",
+        "US",
+        "America",
+        "United States of America"
+      ],
+      "region": "USA"
+    },
+    {
+      "label": "URY",
+      "answer": "Uruguay",
+      "region": "URY"
+    },
+    {
+      "label": "UZB",
+      "answer": "Uzbekistan",
+      "region": "UZB"
+    },
+    {
+      "label": "VUT",
+      "answer": "Vanuatu",
+      "region": "VUT"
+    },
+    {
+      "label": "VAT",
+      "answer": "Vatican City",
+      "aliases": [
+        "Vatican",
+        "Holy See"
+      ],
+      "region": "VAT"
+    },
+    {
+      "label": "VEN",
+      "answer": "Venezuela",
+      "region": "VEN"
+    },
+    {
+      "label": "VNM",
+      "answer": "Vietnam",
+      "region": "VNM"
+    },
+    {
+      "label": "YEM",
+      "answer": "Yemen",
+      "region": "YEM"
+    },
+    {
+      "label": "ZMB",
+      "answer": "Zambia",
+      "region": "ZMB"
+    },
+    {
+      "label": "ZWE",
+      "answer": "Zimbabwe",
+      "region": "ZWE"
+    }
+  ]
+}

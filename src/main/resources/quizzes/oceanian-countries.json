@@ -1,0 +1,83 @@
+{
+  "id": "oceanian-countries",
+  "title": "Countries of Oceania",
+  "description": "Name every country in Oceania – each correct answer lights up on the map.",
+  "category": "Geography",
+  "defaultSeconds": 420,
+  "map": "oceania",
+  "items": [
+    {
+      "label": "AUS",
+      "answer": "Australia",
+      "region": "AUS"
+    },
+    {
+      "label": "FJI",
+      "answer": "Fiji",
+      "region": "FJI"
+    },
+    {
+      "label": "KIR",
+      "answer": "Kiribati",
+      "region": "KIR"
+    },
+    {
+      "label": "MHL",
+      "answer": "Marshall Islands",
+      "region": "MHL"
+    },
+    {
+      "label": "FSM",
+      "answer": "Micronesia",
+      "aliases": [
+        "Federated States of Micronesia"
+      ],
+      "region": "FSM"
+    },
+    {
+      "label": "NRU",
+      "answer": "Nauru",
+      "region": "NRU"
+    },
+    {
+      "label": "NZL",
+      "answer": "New Zealand",
+      "region": "NZL"
+    },
+    {
+      "label": "PLW",
+      "answer": "Palau",
+      "region": "PLW"
+    },
+    {
+      "label": "PNG",
+      "answer": "Papua New Guinea",
+      "region": "PNG"
+    },
+    {
+      "label": "WSM",
+      "answer": "Samoa",
+      "region": "WSM"
+    },
+    {
+      "label": "SLB",
+      "answer": "Solomon Islands",
+      "region": "SLB"
+    },
+    {
+      "label": "TON",
+      "answer": "Tonga",
+      "region": "TON"
+    },
+    {
+      "label": "TUV",
+      "answer": "Tuvalu",
+      "region": "TUV"
+    },
+    {
+      "label": "VUT",
+      "answer": "Vanuatu",
+      "region": "VUT"
+    }
+  ]
+}

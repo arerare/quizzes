@@ -1,0 +1,260 @@
+{
+  "id": "us-states",
+  "title": "US states",
+  "category": "Geography",
+  "description": "Name all 50 states of the USA – each correct answer lights up on the map.",
+  "defaultSeconds": 600,
+  "map": "us-states",
+  "items": [
+    {
+      "label": "AL",
+      "answer": "Alabama",
+      "region": "AL"
+    },
+    {
+      "label": "AK",
+      "answer": "Alaska",
+      "region": "AK"
+    },
+    {
+      "label": "AZ",
+      "answer": "Arizona",
+      "region": "AZ"
+    },
+    {
+      "label": "AR",
+      "answer": "Arkansas",
+      "region": "AR"
+    },
+    {
+      "label": "CA",
+      "answer": "California",
+      "region": "CA"
+    },
+    {
+      "label": "CO",
+      "answer": "Colorado",
+      "region": "CO"
+    },
+    {
+      "label": "CT",
+      "answer": "Connecticut",
+      "region": "CT"
+    },
+    {
+      "label": "DE",
+      "answer": "Delaware",
+      "region": "DE"
+    },
+    {
+      "label": "FL",
+      "answer": "Florida",
+      "region": "FL"
+    },
+    {
+      "label": "GA",
+      "answer": "Georgia",
+      "region": "GA"
+    },
+    {
+      "label": "HI",
+      "answer": "Hawaii",
+      "region": "HI"
+    },
+    {
+      "label": "ID",
+      "answer": "Idaho",
+      "region": "ID"
+    },
+    {
+      "label": "IL",
+      "answer": "Illinois",
+      "region": "IL"
+    },
+    {
+      "label": "IN",
+      "answer": "Indiana",
+      "region": "IN"
+    },
+    {
+      "label": "IA",
+      "answer": "Iowa",
+      "region": "IA"
+    },
+    {
+      "label": "KS",
+      "answer": "Kansas",
+      "region": "KS"
+    },
+    {
+      "label": "KY",
+      "answer": "Kentucky",
+      "region": "KY"
+    },
+    {
+      "label": "LA",
+      "answer": "Louisiana",
+      "region": "LA"
+    },
+    {
+      "label": "ME",
+      "answer": "Maine",
+      "region": "ME"
+    },
+    {
+      "label": "MD",
+      "answer": "Maryland",
+      "region": "MD"
+    },
+    {
+      "label": "MA",
+      "answer": "Massachusetts",
+      "region": "MA"
+    },
+    {
+      "label": "MI",
+      "answer": "Michigan",
+      "region": "MI"
+    },
+    {
+      "label": "MN",
+      "answer": "Minnesota",
+      "region": "MN"
+    },
+    {
+      "label": "MS",
+      "answer": "Mississippi",
+      "region": "MS"
+    },
+    {
+      "label": "MO",
+      "answer": "Missouri",
+      "region": "MO"
+    },
+    {
+      "label": "MT",
+      "answer": "Montana",
+      "region": "MT"
+    },
+    {
+      "label": "NE",
+      "answer": "Nebraska",
+      "region": "NE"
+    },
+    {
+      "label": "NV",
+      "answer": "Nevada",
+      "region": "NV"
+    },
+    {
+      "label": "NH",
+      "answer": "New Hampshire",
+      "region": "NH"
+    },
+    {
+      "label": "NJ",
+      "answer": "New Jersey",
+      "region": "NJ"
+    },
+    {
+      "label": "NM",
+      "answer": "New Mexico",
+      "region": "NM"
+    },
+    {
+      "label": "NY",
+      "answer": "New York",
+      "region": "NY"
+    },
+    {
+      "label": "NC",
+      "answer": "North Carolina",
+      "region": "NC"
+    },
+    {
+      "label": "ND",
+      "answer": "North Dakota",
+      "region": "ND"
+    },
+    {
+      "label": "OH",
+      "answer": "Ohio",
+      "region": "OH"
+    },
+    {
+      "label": "OK",
+      "answer": "Oklahoma",
+      "region": "OK"
+    },
+    {
+      "label": "OR",
+      "answer": "Oregon",
+      "region": "OR"
+    },
+    {
+      "label": "PA",
+      "answer": "Pennsylvania",
+      "region": "PA"
+    },
+    {
+      "label": "RI",
+      "answer": "Rhode Island",
+      "region": "RI"
+    },
+    {
+      "label": "SC",
+      "answer": "South Carolina",
+      "region": "SC"
+    },
+    {
+      "label": "SD",
+      "answer": "South Dakota",
+      "region": "SD"
+    },
+    {
+      "label": "TN",
+      "answer": "Tennessee",
+      "region": "TN"
+    },
+    {
+      "label": "TX",
+      "answer": "Texas",
+      "region": "TX"
+    },
+    {
+      "label": "UT",
+      "answer": "Utah",
+      "region": "UT"
+    },
+    {
+      "label": "VT",
+      "answer": "Vermont",
+      "region": "VT"
+    },
+    {
+      "label": "VA",
+      "answer": "Virginia",
+      "region": "VA"
+    },
+    {
+      "label": "WA",
+      "answer": "Washington",
+      "region": "WA"
+    },
+    {
+      "label": "WV",
+      "answer": "West Virginia",
+      "region": "WV"
+    },
+    {
+      "label": "WI",
+      "answer": "Wisconsin",
+      "region": "WI"
+    },
+    {
+      "label": "WY",
+      "answer": "Wyoming",
+      "region": "WY"
+    }
+  ]
+}

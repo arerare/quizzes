@@ -1,0 +1,271 @@
+{
+  "id": "european-countries",
+  "title": "Countries of Europe",
+  "description": "Name every country in Europe – each correct answer lights up on the map.",
+  "category": "Geography",
+  "defaultSeconds": 900,
+  "map": "europe",
+  "items": [
+    {
+      "label": "ALB",
+      "answer": "Albania",
+      "region": "ALB"
+    },
+    {
+      "label": "AND",
+      "answer": "Andorra",
+      "region": "AND"
+    },
+    {
+      "label": "AUT",
+      "answer": "Austria",
+      "region": "AUT"
+    },
+    {
+      "label": "BLR",
+      "answer": "Belarus",
+      "region": "BLR"
+    },
+    {
+      "label": "BEL",
+      "answer": "Belgium",
+      "region": "BEL"
+    },
+    {
+      "label": "BIH",
+      "answer": "Bosnia and Herzegovina",
+      "aliases": [
+        "Bosnia",
+        "Bosnia Herzegovina"
+      ],
+      "region": "BIH"
+    },
+    {
+      "label": "BGR",
+      "answer": "Bulgaria",
+      "region": "BGR"
+    },
+    {
+      "label": "HRV",
+      "answer": "Croatia",
+      "region": "HRV"
+    },
+    {
+      "label": "CYP",
+      "answer": "Cyprus",
+      "region": "CYP"
+    },
+    {
+      "label": "CZE",
+      "answer": "Czechia",
+      "aliases": [
+        "Czech Republic"
+      ],
+      "region": "CZE"
+    },
+    {
+      "label": "DNK",
+      "answer": "Denmark",
+      "region": "DNK"
+    },
+    {
+      "label": "EST",
+      "answer": "Estonia",
+      "region": "EST"
+    },
+    {
+      "label": "FIN",
+      "answer": "Finland",
+      "region": "FIN"
+    },
+    {
+      "label": "FRA",
+      "answer": "France",
+      "region": "FRA"
+    },
+    {
+      "label": "DEU",
+      "answer": "Germany",
+      "region": "DEU"
+    },
+    {
+      "label": "GRC",
+      "answer": "Greece",
+      "region": "GRC"
+    },
+    {
+      "label": "HUN",
+      "answer": "Hungary",
+      "region": "HUN"
+    },
+    {
+      "label": "ISL",
+      "answer": "Iceland",
+      "region": "ISL"
+    },
+    {
+      "label": "IRL",
+      "answer": "Ireland",
+      "region": "IRL"
+    },
+    {
+      "label": "ITA",
+      "answer": "Italy",
+      "region": "ITA"
+    },
+    {
+      "label": "KOS",
+      "answer": "Kosovo",
+      "region": "KOS"
+    },
+    {
+      "label": "LVA",
+      "answer": "Latvia",
+      "region": "LVA"
+    },
+    {
+      "label": "LIE",
+      "answer": "Liechtenstein",
+      "region": "LIE"
+    },
+    {
+      "label": "LTU",
+      "answer": "Lithuania",
+      "region": "LTU"
+    },
+    {
+      "label": "LUX",
+      "answer": "Luxembourg",
+      "region": "LUX"
+    },
+    {
+      "label": "MLT",
+      "answer": "Malta",
+      "region": "MLT"
+    },
+    {
+      "label": "MDA",
+      "answer": "Moldova",
+      "region": "MDA"
+    },
+    {
+      "label": "MCO",
+      "answer": "Monaco",
+      "region": "MCO"
+    },
+    {
+      "label": "MNE",
+      "answer": "Montenegro",
+      "region": "MNE"
+    },
+    {
+      "label": "NLD",
+      "answer": "Netherlands",
+      "aliases": [
+        "Holland"
+      ],
+      "region": "NLD"
+    },
+    {
+      "label": "MKD",
+      "answer": "North Macedonia",
+      "aliases": [
+        "Macedonia"
+      ],
+      "region": "MKD"
+    },
+    {
+      "label": "NOR",
+      "answer": "Norway",
+      "region": "NOR"
+    },
+    {
+      "label": "POL",
+      "answer": "Poland",
+      "region": "POL"
+    },
+    {
+      "label": "PRT",
+      "answer": "Portugal",
+      "region": "PRT"
+    },
+    {
+      "label": "ROU",
+      "answer": "Romania",
+      "region": "ROU"
+    },
+    {
+      "label": "RUS",
+      "answer": "Russia",
+      "region": "RUS"
+    },
+    {
+      "label": "SMR",
+      "answer": "San Marino",
+      "region": "SMR"
+    },
+    {
+      "label": "SRB",
+      "answer": "Serbia",
+      "region": "SRB"
+    },
+    {
+      "label": "SVK",
+      "answer": "Slovakia",
+      "region": "SVK"
+    },
+    {
+      "label": "SVN",
+      "answer": "Slovenia",
+      "region": "SVN"
+    },
+    {
+      "label": "ESP",
+      "answer": "Spain",
+      "region": "ESP"
+    },
+    {
+      "label": "SWE",
+      "answer": "Sweden",
+      "region": "SWE"
+    },
+    {
+      "label": "CHE",
+      "answer": "Switzerland",
+      "region": "CHE"
+    },
+    {
+      "label": "TUR",
+      "answer": "Turkey",
+      "aliases": [
+        "Türkiye"
+      ],
+      "region": "TUR"
+    },
+    {
+      "label": "UKR",
+      "answer": "Ukraine",
+      "region": "UKR"
+    },
+    {
+      "label": "GBR",
+      "answer": "United Kingdom",
+      "aliases": [
+        "UK",
+        "Great Britain",
+        "Britain",
+        "England"
+      ],
+      "region": "GBR"
+    },
+    {
+      "label": "VAT",
+      "answer": "Vatican City",
+      "aliases": [
+        "Vatican",
+        "Holy See"
+      ],
+      "region": "VAT"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Kotlin
+.kotlin/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# Node / frontend
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Vite build output (generated into the Spring Boot static dir)
+src/main/resources/static/
+
+# Python tooling
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS
+.DS_Store

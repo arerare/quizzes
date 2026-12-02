@@ -1,0 +1,121 @@
+{
+  "id": "man-utd-2026-27",
+  "title": "Man United 2026/27 – first team kit numbers",
+  "description": "Name the player wearing each shirt number. Surname only.",
+  "category": "Sports",
+  "defaultSeconds": 720,
+  "items": [
+    {
+      "label": "1",
+      "answer": "Lammens"
+    },
+    {
+      "label": "2",
+      "answer": "Dalot"
+    },
+    {
+      "label": "3",
+      "answer": "Mazraoui"
+    },
+    {
+      "label": "4",
+      "answer": "de Ligt"
+    },
+    {
+      "label": "5",
+      "answer": "Maguire"
+    },
+    {
+      "label": "6",
+      "answer": "Martínez"
+    },
+    {
+      "label": "7",
+      "answer": "Mount"
+    },
+    {
+      "label": "8",
+      "answer": "Fernandes"
+    },
+    {
+      "label": "9",
+      "answer": "Rashford"
+    },
+    {
+      "label": "10",
+      "answer": "Cunha"
+    },
+    {
+      "label": "11",
+      "answer": "Zirkzee"
+    },
+    {
+      "label": "12",
+      "answer": "Darlow"
+    },
+    {
+      "label": "13",
+      "answer": "Dorgu"
+    },
+    {
+      "label": "15",
+      "answer": "Yoro"
+    },
+    {
+      "label": "16",
+      "answer": "Amad"
+    },
+    {
+      "label": "17",
+      "answer": "Santos"
+    },
+    {
+      "label": "18",
+      "answer": "Tielemans"
+    },
+    {
+      "label": "19",
+      "answer": "Mbeumo"
+    },
+    {
+      "label": "20",
+      "answer": "Baleba"
+    },
+    {
+      "label": "22",
+      "answer": "Heaton"
+    },
+    {
+      "label": "23",
+      "answer": "Shaw"
+    },
+    {
+      "label": "25",
+      "answer": "Ugarte"
+    },
+    {
+      "label": "26",
+      "answer": "Heaven"
+    },
+    {
+      "label": "27",
+      "answer": "Thompson"
+    },
+    {
+      "label": "30",
+      "answer": "Šeško"
+    },
+    {
+      "label": "31",
+      "answer": "Lacey"
+    },
+    {
+      "label": "37",
+      "answer": "Mainoo"
+    },
+    {
+      "label": "41",
+      "answer": "Amass"
+    }
+  ]
+}

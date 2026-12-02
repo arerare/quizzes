@@ -1,0 +1,275 @@
+{
+  "id": "asian-countries",
+  "title": "Countries of Asia",
+  "description": "Name every country in Asia – each correct answer lights up on the map.",
+  "category": "Geography",
+  "defaultSeconds": 1200,
+  "map": "asia",
+  "items": [
+    {
+      "label": "AFG",
+      "answer": "Afghanistan",
+      "region": "AFG"
+    },
+    {
+      "label": "ARM",
+      "answer": "Armenia",
+      "region": "ARM"
+    },
+    {
+      "label": "AZE",
+      "answer": "Azerbaijan",
+      "region": "AZE"
+    },
+    {
+      "label": "BHR",
+      "answer": "Bahrain",
+      "region": "BHR"
+    },
+    {
+      "label": "BGD",
+      "answer": "Bangladesh",
+      "region": "BGD"
+    },
+    {
+      "label": "BTN",
+      "answer": "Bhutan",
+      "region": "BTN"
+    },
+    {
+      "label": "BRN",
+      "answer": "Brunei",
+      "region": "BRN"
+    },
+    {
+      "label": "KHM",
+      "answer": "Cambodia",
+      "region": "KHM"
+    },
+    {
+      "label": "CHN",
+      "answer": "China",
+      "region": "CHN"
+    },
+    {
+      "label": "CYP",
+      "answer": "Cyprus",
+      "region": "CYP"
+    },
+    {
+      "label": "GEO",
+      "answer": "Georgia",
+      "region": "GEO"
+    },
+    {
+      "label": "IND",
+      "answer": "India",
+      "region": "IND"
+    },
+    {
+      "label": "IDN",
+      "answer": "Indonesia",
+      "region": "IDN"
+    },
+    {
+      "label": "IRN",
+      "answer": "Iran",
+      "region": "IRN"
+    },
+    {
+      "label": "IRQ",
+      "answer": "Iraq",
+      "region": "IRQ"
+    },
+    {
+      "label": "ISR",
+      "answer": "Israel",
+      "region": "ISR"
+    },
+    {
+      "label": "JPN",
+      "answer": "Japan",
+      "region": "JPN"
+    },
+    {
+      "label": "JOR",
+      "answer": "Jordan",
+      "region": "JOR"
+    },
+    {
+      "label": "KAZ",
+      "answer": "Kazakhstan",
+      "region": "KAZ"
+    },
+    {
+      "label": "KWT",
+      "answer": "Kuwait",
+      "region": "KWT"
+    },
+    {
+      "label": "KGZ",
+      "answer": "Kyrgyzstan",
+      "region": "KGZ"
+    },
+    {
+      "label": "LAO",
+      "answer": "Laos",
+      "region": "LAO"
+    },
+    {
+      "label": "LBN",
+      "answer": "Lebanon",
+      "region": "LBN"
+    },
+    {
+      "label": "MYS",
+      "answer": "Malaysia",
+      "region": "MYS"
+    },
+    {
+      "label": "MDV",
+      "answer": "Maldives",
+      "region": "MDV"
+    },
+    {
+      "label": "MNG",
+      "answer": "Mongolia",
+      "region": "MNG"
+    },
+    {
+      "label": "MMR",
+      "answer": "Myanmar",
+      "aliases": [
+        "Burma"
+      ],
+      "region": "MMR"
+    },
+    {
+      "label": "NPL",
+      "answer": "Nepal",
+      "region": "NPL"
+    },
+    {
+      "label": "PRK",
+      "answer": "North Korea",
+      "region": "PRK"
+    },
+    {
+      "label": "OMN",
+      "answer": "Oman",
+      "region": "OMN"
+    },
+    {
+      "label": "PAK",
+      "answer": "Pakistan",
+      "region": "PAK"
+    },
+    {
+      "label": "PSX",
+      "answer": "Palestine",
+      "region": "PSX"
+    },
+    {
+      "label": "PHL",
+      "answer": "Philippines",
+      "region": "PHL"
+    },
+    {
+      "label": "QAT",
+      "answer": "Qatar",
+      "region": "QAT"
+    },
+    {
+      "label": "RUS",
+      "answer": "Russia",
+      "region": "RUS"
+    },
+    {
+      "label": "SAU",
+      "answer": "Saudi Arabia",
+      "region": "SAU"
+    },
+    {
+      "label": "SGP",
+      "answer": "Singapore",
+      "region": "SGP"
+    },
+    {
+      "label": "KOR",
+      "answer": "South Korea",
+      "aliases": [
+        "Republic of Korea"
+      ],
+      "region": "KOR"
+    },
+    {
+      "label": "LKA",
+      "answer": "Sri Lanka",
+      "region": "LKA"
+    },
+    {
+      "label": "SYR",
+      "answer": "Syria",
+      "region": "SYR"
+    },
+    {
+      "label": "TWN",
+      "answer": "Taiwan",
+      "region": "TWN"
+    },
+    {
+      "label": "TJK",
+      "answer": "Tajikistan",
+      "region": "TJK"
+    },
+    {
+      "label": "THA",
+      "answer": "Thailand",
+      "region": "THA"
+    },
+    {
+      "label": "TLS",
+      "answer": "Timor-Leste",
+      "aliases": [
+        "East Timor"
+      ],
+      "region": "TLS"
+    },
+    {
+      "label": "TUR",
+      "answer": "Turkey",
+      "aliases": [
+        "Türkiye"
+      ],
+      "region": "TUR"
+    },
+    {
+      "label": "TKM",
+      "answer": "Turkmenistan",
+      "region": "TKM"
+    },
+    {
+      "label": "ARE",
+      "answer": "United Arab Emirates",
+      "aliases": [
+        "UAE"
+      ],
+      "region": "ARE"
+    },
+    {
+      "label": "UZB",
+      "answer": "Uzbekistan",
+      "region": "UZB"
+    },
+    {
+      "label": "VNM",
+      "answer": "Vietnam",
+      "region": "VNM"
+    },
+    {
+      "label": "YEM",
+      "answer": "Yemen",
+      "region": "YEM"
+    }
+  ]
+}
