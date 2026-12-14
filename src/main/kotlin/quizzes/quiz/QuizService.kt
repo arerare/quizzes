@@ -6,13 +6,13 @@ import org.springframework.stereotype.Service
 class QuizService(private val repository: QuizRepository) {
 
     fun list(): List<QuizSummary> = repository.all().map {
-        QuizSummary(it.id, it.title, it.description, it.category, it.defaultSeconds, it.items.size, it.map)
+        QuizSummary(it.id, it.title, it.description, it.category, it.defaultSeconds, it.items.size, it.map, it.variantOf)
     }
 
     /** Only labels are exposed; answers stay on the server until guessed or revealed. */
     fun details(id: String): QuizDetails = get(id).let { q ->
         QuizDetails(q.id, q.title, q.description, q.defaultSeconds, q.map,
-            q.items.mapIndexed { i, item -> QuizSlot(i, item.label, item.region) })
+            q.items.mapIndexed { i, item -> QuizSlot(i, item.label, item.region, item.groups) })
     }
 
     fun guess(id: String, req: GuessRequest): GuessResponse {

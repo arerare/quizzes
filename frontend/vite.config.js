@@ -3,6 +3,6 @@ import vue from '@vitejs/plugin-vue'
 
 export default defineConfig({
   plugins: [vue()],
-  server: { proxy: { '/api': 'http://localhost:8080' } },
+  server: { proxy: { '/api': process.env.API_URL || 'http://localhost:8080' } },
   build: { outDir: '../src/main/resources/static', emptyOutDir: true },
 })

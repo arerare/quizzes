@@ -1,9 +1,9 @@
 {
   "id": "african-countries",
   "title": "Countries of Africa",
-  "description": "Name every country in Africa – each correct answer lights up on the map.",
   "category": "Geography",
-  "defaultSeconds": 1500,
+  "description": "Name every country in Africa – each correct answer lights up on the map.",
+  "defaultSeconds": 600,
   "map": "africa",
   "items": [
     {

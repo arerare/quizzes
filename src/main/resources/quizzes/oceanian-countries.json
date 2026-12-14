@@ -3,7 +3,7 @@
   "title": "Countries of Oceania",
   "description": "Name every country in Oceania – each correct answer lights up on the map.",
   "category": "Geography",
-  "defaultSeconds": 420,
+  "defaultSeconds": 300,
   "map": "oceania",
   "items": [
     {

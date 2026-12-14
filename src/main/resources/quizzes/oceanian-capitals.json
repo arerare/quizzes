@@ -1,0 +1,87 @@
+{
+  "id": "oceanian-capitals",
+  "title": "Capitals of Oceania",
+  "description": "Name the capital of every country in Oceania – each correct answer lights up its country on the map.",
+  "category": "Geography",
+  "defaultSeconds": 300,
+  "map": "oceania",
+  "variantOf": "oceanian-countries",
+  "items": [
+    {
+      "label": "AUS",
+      "answer": "Canberra",
+      "region": "AUS"
+    },
+    {
+      "label": "FJI",
+      "answer": "Suva",
+      "region": "FJI"
+    },
+    {
+      "label": "KIR",
+      "answer": "Tarawa",
+      "aliases": [
+        "South Tarawa"
+      ],
+      "region": "KIR"
+    },
+    {
+      "label": "MHL",
+      "answer": "Majuro",
+      "region": "MHL"
+    },
+    {
+      "label": "FSM",
+      "answer": "Palikir",
+      "region": "FSM"
+    },
+    {
+      "label": "NRU",
+      "answer": "Yaren",
+      "region": "NRU"
+    },
+    {
+      "label": "NZL",
+      "answer": "Wellington",
+      "region": "NZL"
+    },
+    {
+      "label": "PLW",
+      "answer": "Ngerulmud",
+      "aliases": [
+        "Melekeok"
+      ],
+      "region": "PLW"
+    },
+    {
+      "label": "PNG",
+      "answer": "Port Moresby",
+      "region": "PNG"
+    },
+    {
+      "label": "WSM",
+      "answer": "Apia",
+      "region": "WSM"
+    },
+    {
+      "label": "SLB",
+      "answer": "Honiara",
+      "region": "SLB"
+    },
+    {
+      "label": "TON",
+      "answer": "Nuku'alofa",
+      "region": "TON"
+    },
+    {
+      "label": "TUV",
+      "answer": "Funafuti",
+      "region": "TUV"
+    },
+    {
+      "label": "VUT",
+      "answer": "Port Vila",
+      "region": "VUT"
+    }
+  ]
+}

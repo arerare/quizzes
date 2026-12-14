@@ -1,9 +1,9 @@
 {
   "id": "asian-countries",
   "title": "Countries of Asia",
-  "description": "Name every country in Asia – each correct answer lights up on the map.",
   "category": "Geography",
-  "defaultSeconds": 1200,
+  "description": "Name every country in Asia – each correct answer lights up on the map.",
+  "defaultSeconds": 600,
   "map": "asia",
   "items": [
     {
@@ -50,11 +50,6 @@
       "label": "CHN",
       "answer": "China",
       "region": "CHN"
-    },
-    {
-      "label": "CYP",
-      "answer": "Cyprus",
-      "region": "CYP"
     },
     {
       "label": "GEO",

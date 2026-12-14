@@ -1,0 +1,303 @@
+{
+  "id": "african-capitals",
+  "title": "Capitals of Africa",
+  "description": "Name the capital of every country in Africa – each correct answer lights up its country on the map.",
+  "category": "Geography",
+  "defaultSeconds": 600,
+  "map": "africa",
+  "variantOf": "african-countries",
+  "items": [
+    {
+      "label": "DZA",
+      "answer": "Algiers",
+      "region": "DZA"
+    },
+    {
+      "label": "AGO",
+      "answer": "Luanda",
+      "region": "AGO"
+    },
+    {
+      "label": "BEN",
+      "answer": "Porto-Novo",
+      "aliases": [
+        "Cotonou"
+      ],
+      "region": "BEN"
+    },
+    {
+      "label": "BWA",
+      "answer": "Gaborone",
+      "region": "BWA"
+    },
+    {
+      "label": "BFA",
+      "answer": "Ouagadougou",
+      "region": "BFA"
+    },
+    {
+      "label": "BDI",
+      "answer": "Gitega",
+      "aliases": [
+        "Bujumbura"
+      ],
+      "region": "BDI"
+    },
+    {
+      "label": "CMR",
+      "answer": "Yaounde",
+      "region": "CMR"
+    },
+    {
+      "label": "CPV",
+      "answer": "Praia",
+      "region": "CPV"
+    },
+    {
+      "label": "CAF",
+      "answer": "Bangui",
+      "region": "CAF"
+    },
+    {
+      "label": "TCD",
+      "answer": "N'Djamena",
+      "region": "TCD"
+    },
+    {
+      "label": "COM",
+      "answer": "Moroni",
+      "region": "COM"
+    },
+    {
+      "label": "COD",
+      "answer": "Kinshasa",
+      "region": "COD"
+    },
+    {
+      "label": "DJI",
+      "answer": "Djibouti",
+      "region": "DJI"
+    },
+    {
+      "label": "EGY",
+      "answer": "Cairo",
+      "region": "EGY"
+    },
+    {
+      "label": "GNQ",
+      "answer": "Malabo",
+      "aliases": [
+        "Ciudad de la Paz"
+      ],
+      "region": "GNQ"
+    },
+    {
+      "label": "ERI",
+      "answer": "Asmara",
+      "region": "ERI"
+    },
+    {
+      "label": "SWZ",
+      "answer": "Mbabane",
+      "aliases": [
+        "Lobamba"
+      ],
+      "region": "SWZ"
+    },
+    {
+      "label": "ETH",
+      "answer": "Addis Ababa",
+      "region": "ETH"
+    },
+    {
+      "label": "GAB",
+      "answer": "Libreville",
+      "region": "GAB"
+    },
+    {
+      "label": "GMB",
+      "answer": "Banjul",
+      "region": "GMB"
+    },
+    {
+      "label": "GHA",
+      "answer": "Accra",
+      "region": "GHA"
+    },
+    {
+      "label": "GIN",
+      "answer": "Conakry",
+      "region": "GIN"
+    },
+    {
+      "label": "GNB",
+      "answer": "Bissau",
+      "region": "GNB"
+    },
+    {
+      "label": "CIV",
+      "answer": "Yamoussoukro",
+      "aliases": [
+        "Abidjan"
+      ],
+      "region": "CIV"
+    },
+    {
+      "label": "KEN",
+      "answer": "Nairobi",
+      "region": "KEN"
+    },
+    {
+      "label": "LSO",
+      "answer": "Maseru",
+      "region": "LSO"
+    },
+    {
+      "label": "LBR",
+      "answer": "Monrovia",
+      "region": "LBR"
+    },
+    {
+      "label": "LBY",
+      "answer": "Tripoli",
+      "region": "LBY"
+    },
+    {
+      "label": "MDG",
+      "answer": "Antananarivo",
+      "region": "MDG"
+    },
+    {
+      "label": "MWI",
+      "answer": "Lilongwe",
+      "region": "MWI"
+    },
+    {
+      "label": "MLI",
+      "answer": "Bamako",
+      "region": "MLI"
+    },
+    {
+      "label": "MRT",
+      "answer": "Nouakchott",
+      "region": "MRT"
+    },
+    {
+      "label": "MUS",
+      "answer": "Port Louis",
+      "region": "MUS"
+    },
+    {
+      "label": "MAR",
+      "answer": "Rabat",
+      "region": "MAR"
+    },
+    {
+      "label": "MOZ",
+      "answer": "Maputo",
+      "region": "MOZ"
+    },
+    {
+      "label": "NAM",
+      "answer": "Windhoek",
+      "region": "NAM"
+    },
+    {
+      "label": "NER",
+      "answer": "Niamey",
+      "region": "NER"
+    },
+    {
+      "label": "NGA",
+      "answer": "Abuja",
+      "region": "NGA"
+    },
+    {
+      "label": "COG",
+      "answer": "Brazzaville",
+      "region": "COG"
+    },
+    {
+      "label": "RWA",
+      "answer": "Kigali",
+      "region": "RWA"
+    },
+    {
+      "label": "STP",
+      "answer": "Sao Tome",
+      "region": "STP"
+    },
+    {
+      "label": "SEN",
+      "answer": "Dakar",
+      "region": "SEN"
+    },
+    {
+      "label": "SYC",
+      "answer": "Victoria",
+      "region": "SYC"
+    },
+    {
+      "label": "SLE",
+      "answer": "Freetown",
+      "region": "SLE"
+    },
+    {
+      "label": "SOM",
+      "answer": "Mogadishu",
+      "region": "SOM"
+    },
+    {
+      "label": "ZAF",
+      "answer": "Pretoria",
+      "aliases": [
+        "Cape Town",
+        "Bloemfontein"
+      ],
+      "region": "ZAF"
+    },
+    {
+      "label": "SDS",
+      "answer": "Juba",
+      "region": "SDS"
+    },
+    {
+      "label": "SDN",
+      "answer": "Khartoum",
+      "region": "SDN"
+    },
+    {
+      "label": "TZA",
+      "answer": "Dodoma",
+      "aliases": [
+        "Dar es Salaam"
+      ],
+      "region": "TZA"
+    },
+    {
+      "label": "TGO",
+      "answer": "Lome",
+      "region": "TGO"
+    },
+    {
+      "label": "TUN",
+      "answer": "Tunis",
+      "region": "TUN"
+    },
+    {
+      "label": "UGA",
+      "answer": "Kampala",
+      "region": "UGA"
+    },
+    {
+      "label": "ZMB",
+      "answer": "Lusaka",
+      "region": "ZMB"
+    },
+    {
+      "label": "ZWE",
+      "answer": "Harare",
+      "region": "ZWE"
+    }
+  ]
+}

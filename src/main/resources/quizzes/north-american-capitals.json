@@ -1,0 +1,133 @@
+{
+  "id": "north-american-capitals",
+  "title": "Capitals of North America",
+  "description": "Name the capital of every country in North America – each correct answer lights up its country on the map.",
+  "category": "Geography",
+  "defaultSeconds": 480,
+  "map": "north-america",
+  "variantOf": "north-american-countries",
+  "items": [
+    {
+      "label": "ATG",
+      "answer": "Saint John's",
+      "aliases": [
+        "St Johns"
+      ],
+      "region": "ATG"
+    },
+    {
+      "label": "BHS",
+      "answer": "Nassau",
+      "region": "BHS"
+    },
+    {
+      "label": "BRB",
+      "answer": "Bridgetown",
+      "region": "BRB"
+    },
+    {
+      "label": "BLZ",
+      "answer": "Belmopan",
+      "region": "BLZ"
+    },
+    {
+      "label": "CAN",
+      "answer": "Ottawa",
+      "region": "CAN"
+    },
+    {
+      "label": "CRI",
+      "answer": "San Jose",
+      "region": "CRI"
+    },
+    {
+      "label": "CUB",
+      "answer": "Havana",
+      "region": "CUB"
+    },
+    {
+      "label": "DMA",
+      "answer": "Roseau",
+      "region": "DMA"
+    },
+    {
+      "label": "DOM",
+      "answer": "Santo Domingo",
+      "region": "DOM"
+    },
+    {
+      "label": "SLV",
+      "answer": "San Salvador",
+      "region": "SLV"
+    },
+    {
+      "label": "GRD",
+      "answer": "Saint George's",
+      "region": "GRD"
+    },
+    {
+      "label": "GTM",
+      "answer": "Guatemala City",
+      "region": "GTM"
+    },
+    {
+      "label": "HTI",
+      "answer": "Port-au-Prince",
+      "region": "HTI"
+    },
+    {
+      "label": "HND",
+      "answer": "Tegucigalpa",
+      "region": "HND"
+    },
+    {
+      "label": "JAM",
+      "answer": "Kingston",
+      "region": "JAM"
+    },
+    {
+      "label": "MEX",
+      "answer": "Mexico City",
+      "region": "MEX"
+    },
+    {
+      "label": "NIC",
+      "answer": "Managua",
+      "region": "NIC"
+    },
+    {
+      "label": "PAN",
+      "answer": "Panama City",
+      "region": "PAN"
+    },
+    {
+      "label": "KNA",
+      "answer": "Basseterre",
+      "region": "KNA"
+    },
+    {
+      "label": "LCA",
+      "answer": "Castries",
+      "region": "LCA"
+    },
+    {
+      "label": "VCT",
+      "answer": "Kingstown",
+      "region": "VCT"
+    },
+    {
+      "label": "TTO",
+      "answer": "Port of Spain",
+      "region": "TTO"
+    },
+    {
+      "label": "USA",
+      "answer": "Washington, D.C.",
+      "aliases": [
+        "Washington",
+        "Washington DC"
+      ],
+      "region": "USA"
+    }
+  ]
+}

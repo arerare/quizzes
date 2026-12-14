@@ -1,0 +1,269 @@
+{
+  "id": "asian-capitals",
+  "title": "Capitals of Asia",
+  "description": "Name the capital of every country in Asia – each correct answer lights up its country on the map.",
+  "category": "Geography",
+  "defaultSeconds": 600,
+  "map": "asia",
+  "variantOf": "asian-countries",
+  "items": [
+    {
+      "label": "AFG",
+      "answer": "Kabul",
+      "region": "AFG"
+    },
+    {
+      "label": "ARM",
+      "answer": "Yerevan",
+      "region": "ARM"
+    },
+    {
+      "label": "AZE",
+      "answer": "Baku",
+      "region": "AZE"
+    },
+    {
+      "label": "BHR",
+      "answer": "Manama",
+      "region": "BHR"
+    },
+    {
+      "label": "BGD",
+      "answer": "Dhaka",
+      "region": "BGD"
+    },
+    {
+      "label": "BTN",
+      "answer": "Thimphu",
+      "region": "BTN"
+    },
+    {
+      "label": "BRN",
+      "answer": "Bandar Seri Begawan",
+      "region": "BRN"
+    },
+    {
+      "label": "KHM",
+      "answer": "Phnom Penh",
+      "region": "KHM"
+    },
+    {
+      "label": "CHN",
+      "answer": "Beijing",
+      "aliases": [
+        "Peking"
+      ],
+      "region": "CHN"
+    },
+    {
+      "label": "GEO",
+      "answer": "Tbilisi",
+      "region": "GEO"
+    },
+    {
+      "label": "IND",
+      "answer": "New Delhi",
+      "region": "IND"
+    },
+    {
+      "label": "IDN",
+      "answer": "Jakarta",
+      "region": "IDN"
+    },
+    {
+      "label": "IRN",
+      "answer": "Tehran",
+      "region": "IRN"
+    },
+    {
+      "label": "IRQ",
+      "answer": "Baghdad",
+      "region": "IRQ"
+    },
+    {
+      "label": "ISR",
+      "answer": "Jerusalem",
+      "region": "ISR"
+    },
+    {
+      "label": "JPN",
+      "answer": "Tokyo",
+      "region": "JPN"
+    },
+    {
+      "label": "JOR",
+      "answer": "Amman",
+      "region": "JOR"
+    },
+    {
+      "label": "KAZ",
+      "answer": "Astana",
+      "region": "KAZ"
+    },
+    {
+      "label": "KWT",
+      "answer": "Kuwait City",
+      "region": "KWT"
+    },
+    {
+      "label": "KGZ",
+      "answer": "Bishkek",
+      "region": "KGZ"
+    },
+    {
+      "label": "LAO",
+      "answer": "Vientiane",
+      "region": "LAO"
+    },
+    {
+      "label": "LBN",
+      "answer": "Beirut",
+      "region": "LBN"
+    },
+    {
+      "label": "MYS",
+      "answer": "Kuala Lumpur",
+      "region": "MYS"
+    },
+    {
+      "label": "MDV",
+      "answer": "Male",
+      "region": "MDV"
+    },
+    {
+      "label": "MNG",
+      "answer": "Ulaanbaatar",
+      "region": "MNG"
+    },
+    {
+      "label": "MMR",
+      "answer": "Naypyidaw",
+      "aliases": [
+        "Nay Pyi Taw"
+      ],
+      "region": "MMR"
+    },
+    {
+      "label": "NPL",
+      "answer": "Kathmandu",
+      "region": "NPL"
+    },
+    {
+      "label": "PRK",
+      "answer": "Pyongyang",
+      "region": "PRK"
+    },
+    {
+      "label": "OMN",
+      "answer": "Muscat",
+      "region": "OMN"
+    },
+    {
+      "label": "PAK",
+      "answer": "Islamabad",
+      "region": "PAK"
+    },
+    {
+      "label": "PSX",
+      "answer": "Ramallah",
+      "region": "PSX"
+    },
+    {
+      "label": "PHL",
+      "answer": "Manila",
+      "region": "PHL"
+    },
+    {
+      "label": "QAT",
+      "answer": "Doha",
+      "region": "QAT"
+    },
+    {
+      "label": "RUS",
+      "answer": "Moscow",
+      "region": "RUS"
+    },
+    {
+      "label": "SAU",
+      "answer": "Riyadh",
+      "region": "SAU"
+    },
+    {
+      "label": "SGP",
+      "answer": "Singapore",
+      "region": "SGP"
+    },
+    {
+      "label": "KOR",
+      "answer": "Seoul",
+      "region": "KOR"
+    },
+    {
+      "label": "LKA",
+      "answer": "Sri Jayawardenepura Kotte",
+      "aliases": [
+        "Kotte",
+        "Colombo"
+      ],
+      "region": "LKA"
+    },
+    {
+      "label": "SYR",
+      "answer": "Damascus",
+      "region": "SYR"
+    },
+    {
+      "label": "TWN",
+      "answer": "Taipei",
+      "region": "TWN"
+    },
+    {
+      "label": "TJK",
+      "answer": "Dushanbe",
+      "region": "TJK"
+    },
+    {
+      "label": "THA",
+      "answer": "Bangkok",
+      "region": "THA"
+    },
+    {
+      "label": "TLS",
+      "answer": "Dili",
+      "region": "TLS"
+    },
+    {
+      "label": "TUR",
+      "answer": "Ankara",
+      "region": "TUR"
+    },
+    {
+      "label": "TKM",
+      "answer": "Ashgabat",
+      "region": "TKM"
+    },
+    {
+      "label": "ARE",
+      "answer": "Abu Dhabi",
+      "region": "ARE"
+    },
+    {
+      "label": "UZB",
+      "answer": "Tashkent",
+      "region": "UZB"
+    },
+    {
+      "label": "VNM",
+      "answer": "Hanoi",
+      "region": "VNM"
+    },
+    {
+      "label": "YEM",
+      "answer": "Sana'a",
+      "aliases": [
+        "Sanaa"
+      ],
+      "region": "YEM"
+    }
+  ]
+}

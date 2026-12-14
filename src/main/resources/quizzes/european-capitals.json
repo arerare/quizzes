@@ -1,0 +1,252 @@
+{
+  "id": "european-capitals",
+  "title": "Capitals of Europe",
+  "description": "Name the capital of every country in Europe – each correct answer lights up its country on the map.",
+  "category": "Geography",
+  "defaultSeconds": 600,
+  "map": "europe",
+  "variantOf": "european-countries",
+  "items": [
+    {
+      "label": "ALB",
+      "answer": "Tirana",
+      "region": "ALB"
+    },
+    {
+      "label": "AND",
+      "answer": "Andorra la Vella",
+      "region": "AND"
+    },
+    {
+      "label": "AUT",
+      "answer": "Vienna",
+      "region": "AUT"
+    },
+    {
+      "label": "BLR",
+      "answer": "Minsk",
+      "region": "BLR"
+    },
+    {
+      "label": "BEL",
+      "answer": "Brussels",
+      "region": "BEL"
+    },
+    {
+      "label": "BIH",
+      "answer": "Sarajevo",
+      "region": "BIH"
+    },
+    {
+      "label": "BGR",
+      "answer": "Sofia",
+      "region": "BGR"
+    },
+    {
+      "label": "HRV",
+      "answer": "Zagreb",
+      "region": "HRV"
+    },
+    {
+      "label": "CYP",
+      "answer": "Nicosia",
+      "region": "CYP"
+    },
+    {
+      "label": "CZE",
+      "answer": "Prague",
+      "region": "CZE"
+    },
+    {
+      "label": "DNK",
+      "answer": "Copenhagen",
+      "region": "DNK"
+    },
+    {
+      "label": "EST",
+      "answer": "Tallinn",
+      "region": "EST"
+    },
+    {
+      "label": "FIN",
+      "answer": "Helsinki",
+      "region": "FIN"
+    },
+    {
+      "label": "FRA",
+      "answer": "Paris",
+      "region": "FRA"
+    },
+    {
+      "label": "DEU",
+      "answer": "Berlin",
+      "region": "DEU"
+    },
+    {
+      "label": "GRC",
+      "answer": "Athens",
+      "region": "GRC"
+    },
+    {
+      "label": "HUN",
+      "answer": "Budapest",
+      "region": "HUN"
+    },
+    {
+      "label": "ISL",
+      "answer": "Reykjavik",
+      "region": "ISL"
+    },
+    {
+      "label": "IRL",
+      "answer": "Dublin",
+      "region": "IRL"
+    },
+    {
+      "label": "ITA",
+      "answer": "Rome",
+      "region": "ITA"
+    },
+    {
+      "label": "KOS",
+      "answer": "Pristina",
+      "aliases": [
+        "Prishtina"
+      ],
+      "region": "KOS"
+    },
+    {
+      "label": "LVA",
+      "answer": "Riga",
+      "region": "LVA"
+    },
+    {
+      "label": "LIE",
+      "answer": "Vaduz",
+      "region": "LIE"
+    },
+    {
+      "label": "LTU",
+      "answer": "Vilnius",
+      "region": "LTU"
+    },
+    {
+      "label": "LUX",
+      "answer": "Luxembourg City",
+      "region": "LUX"
+    },
+    {
+      "label": "MLT",
+      "answer": "Valletta",
+      "region": "MLT"
+    },
+    {
+      "label": "MDA",
+      "answer": "Chisinau",
+      "region": "MDA"
+    },
+    {
+      "label": "MCO",
+      "answer": "Monaco",
+      "region": "MCO"
+    },
+    {
+      "label": "MNE",
+      "answer": "Podgorica",
+      "region": "MNE"
+    },
+    {
+      "label": "NLD",
+      "answer": "Amsterdam",
+      "region": "NLD"
+    },
+    {
+      "label": "MKD",
+      "answer": "Skopje",
+      "region": "MKD"
+    },
+    {
+      "label": "NOR",
+      "answer": "Oslo",
+      "region": "NOR"
+    },
+    {
+      "label": "POL",
+      "answer": "Warsaw",
+      "region": "POL"
+    },
+    {
+      "label": "PRT",
+      "answer": "Lisbon",
+      "region": "PRT"
+    },
+    {
+      "label": "ROU",
+      "answer": "Bucharest",
+      "region": "ROU"
+    },
+    {
+      "label": "RUS",
+      "answer": "Moscow",
+      "region": "RUS"
+    },
+    {
+      "label": "SMR",
+      "answer": "San Marino",
+      "region": "SMR"
+    },
+    {
+      "label": "SRB",
+      "answer": "Belgrade",
+      "region": "SRB"
+    },
+    {
+      "label": "SVK",
+      "answer": "Bratislava",
+      "region": "SVK"
+    },
+    {
+      "label": "SVN",
+      "answer": "Ljubljana",
+      "region": "SVN"
+    },
+    {
+      "label": "ESP",
+      "answer": "Madrid",
+      "region": "ESP"
+    },
+    {
+      "label": "SWE",
+      "answer": "Stockholm",
+      "region": "SWE"
+    },
+    {
+      "label": "CHE",
+      "answer": "Bern",
+      "region": "CHE"
+    },
+    {
+      "label": "TUR",
+      "answer": "Ankara",
+      "region": "TUR"
+    },
+    {
+      "label": "UKR",
+      "answer": "Kyiv",
+      "aliases": [
+        "Kiev"
+      ],
+      "region": "UKR"
+    },
+    {
+      "label": "GBR",
+      "answer": "London",
+      "region": "GBR"
+    },
+    {
+      "label": "VAT",
+      "answer": "Vatican City",
+      "region": "VAT"
+    }
+  ]
+}
