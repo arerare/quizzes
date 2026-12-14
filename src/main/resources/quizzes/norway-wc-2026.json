@@ -1,0 +1,139 @@
+{
+  "id": "norway-wc-2026",
+  "title": "Norway World Cup 2026 – squad shirt numbers",
+  "description": "Name the player wearing each shirt number. Surname only.",
+  "category": "Sports",
+  "defaultSeconds": 600,
+  "items": [
+    {
+      "label": "1",
+      "answer": "Nyland"
+    },
+    {
+      "label": "2",
+      "answer": "Thorsby"
+    },
+    {
+      "label": "3",
+      "answer": "Ajer"
+    },
+    {
+      "label": "4",
+      "answer": "Østigård",
+      "aliases": [
+        "Ostigard"
+      ]
+    },
+    {
+      "label": "5",
+      "answer": "Møller Wolfe",
+      "aliases": [
+        "Wolfe",
+        "Moller Wolfe"
+      ]
+    },
+    {
+      "label": "6",
+      "answer": "Berg"
+    },
+    {
+      "label": "7",
+      "answer": "Sørloth",
+      "aliases": [
+        "Sorloth"
+      ]
+    },
+    {
+      "label": "8",
+      "answer": "Berge"
+    },
+    {
+      "label": "9",
+      "answer": "Haaland"
+    },
+    {
+      "label": "10",
+      "answer": "Ødegaard",
+      "aliases": [
+        "Odegaard"
+      ]
+    },
+    {
+      "label": "11",
+      "answer": "Strand Larsen",
+      "aliases": [
+        "Larsen"
+      ]
+    },
+    {
+      "label": "12",
+      "answer": "Tangvik"
+    },
+    {
+      "label": "13",
+      "answer": "Selvik"
+    },
+    {
+      "label": "14",
+      "answer": "Aursnes"
+    },
+    {
+      "label": "15",
+      "answer": "Bjørkan",
+      "aliases": [
+        "Bjorkan"
+      ]
+    },
+    {
+      "label": "16",
+      "answer": "Holmgren Pedersen",
+      "aliases": [
+        "Pedersen",
+        "Holmgren"
+      ]
+    },
+    {
+      "label": "17",
+      "answer": "Heggem"
+    },
+    {
+      "label": "18",
+      "answer": "Thorstvedt"
+    },
+    {
+      "label": "19",
+      "answer": "Aasgaard"
+    },
+    {
+      "label": "20",
+      "answer": "Nusa"
+    },
+    {
+      "label": "21",
+      "answer": "Schjelderup"
+    },
+    {
+      "label": "22",
+      "answer": "Bobb"
+    },
+    {
+      "label": "23",
+      "answer": "Hauge"
+    },
+    {
+      "label": "24",
+      "answer": "Langås",
+      "aliases": [
+        "Langas"
+      ]
+    },
+    {
+      "label": "25",
+      "answer": "Falchener"
+    },
+    {
+      "label": "26",
+      "answer": "Ryerson"
+    }
+  ]
+}

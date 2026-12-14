@@ -1,0 +1,74 @@
+{
+  "id": "south-american-capitals",
+  "title": "Capitals of South America",
+  "description": "Name the capital of every country in South America – each correct answer lights up its country on the map.",
+  "category": "Geography",
+  "defaultSeconds": 300,
+  "map": "south-america",
+  "variantOf": "south-american-countries",
+  "items": [
+    {
+      "label": "ARG",
+      "answer": "Buenos Aires",
+      "region": "ARG"
+    },
+    {
+      "label": "BOL",
+      "answer": "Sucre",
+      "aliases": [
+        "La Paz"
+      ],
+      "region": "BOL"
+    },
+    {
+      "label": "BRA",
+      "answer": "Brasilia",
+      "region": "BRA"
+    },
+    {
+      "label": "CHL",
+      "answer": "Santiago",
+      "region": "CHL"
+    },
+    {
+      "label": "COL",
+      "answer": "Bogota",
+      "region": "COL"
+    },
+    {
+      "label": "ECU",
+      "answer": "Quito",
+      "region": "ECU"
+    },
+    {
+      "label": "GUY",
+      "answer": "Georgetown",
+      "region": "GUY"
+    },
+    {
+      "label": "PRY",
+      "answer": "Asuncion",
+      "region": "PRY"
+    },
+    {
+      "label": "PER",
+      "answer": "Lima",
+      "region": "PER"
+    },
+    {
+      "label": "SUR",
+      "answer": "Paramaribo",
+      "region": "SUR"
+    },
+    {
+      "label": "URY",
+      "answer": "Montevideo",
+      "region": "URY"
+    },
+    {
+      "label": "VEN",
+      "answer": "Caracas",
+      "region": "VEN"
+    }
+  ]
+}

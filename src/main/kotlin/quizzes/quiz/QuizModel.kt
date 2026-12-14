@@ -8,6 +8,7 @@ data class QuizItem(
     val answer: String,
     val aliases: List<String> = emptyList(),
     val region: String? = null,
+    val groups: List<String> = emptyList(),
 )
 
 data class QuizDefinition(
@@ -17,6 +18,7 @@ data class QuizDefinition(
     val category: String = "Other",
     val defaultSeconds: Int = 600,
     val map: String? = null,
+    val variantOf: String? = null,
     val items: List<QuizItem>,
 )
 

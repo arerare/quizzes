@@ -10,6 +10,7 @@ export function useQuizSession(quiz) {
   const running = ref(false)
   const finished = ref(false)
   const secondsLeft = ref(0)
+  const elapsed = ref(0)
   const name = ref(localStorage.getItem('quizName') || '')
   const scores = ref([])
   const mapData = ref(null)        // { width, height, regions: [{id, d, marker?}], context }
@@ -20,9 +21,21 @@ export function useQuizSession(quiz) {
   let checking = false
 
   const correctCount = computed(() => slots.value.filter(s => s.status === 'correct').length)
+  /** Per-group (e.g. continent) found/total counters; a slot in several groups counts in each. Empty if the quiz has no groups. */
+  const groupCounts = computed(() => {
+    const counts = {}
+    for (const s of slots.value) {
+      for (const g of s.groups || []) {
+        counts[g] ??= { name: g, found: 0, total: 0 }
+        counts[g].total++
+        if (s.status === 'correct') counts[g].found++
+      }
+    }
+    return Object.values(counts)
+  })
   const regionStatus = computed(() => Object.fromEntries(slots.value.map(s => [s.region, s.status])))
   const chips = computed(() => slots.value.filter(s => s.status !== 'pending'))
-  const timeLabel = computed(() => (!running.value && !finished.value ? '--:--' : fmt(secondsLeft.value)))
+  const timeLabel = computed(() => (!running.value && !finished.value ? '--:--' : fmt(elapsed.value)))
   const message = computed(() => {
     if (!finished.value) return ''
     const total = slots.value.length
@@ -56,10 +69,12 @@ export function useQuizSession(quiz) {
     endAt = startedAt + limitSeconds() * 1000
     clearInterval(timer)
     timer = setInterval(tick, 250)
+    elapsed.value = 0
     tick()
   }
 
   function tick() {
+    elapsed.value = Math.min(Math.floor((Date.now() - startedAt) / 1000), Math.round((endAt - startedAt) / 1000))
     secondsLeft.value = Math.max(0, Math.ceil((endAt - Date.now()) / 1000))
     if (secondsLeft.value <= 0) finish()
   }
@@ -74,6 +89,7 @@ export function useQuizSession(quiz) {
     finished.value = true
     clearInterval(timer)
     const used = Math.round((Date.now() - startedAt) / 1000)
+    elapsed.value = Math.min(used, Math.round((endAt - startedAt) / 1000))
     secondsLeft.value = 0
     for (const r of await api.reveal(quiz.id)) {
       const slot = slots.value.find(s => s.index === r.index)
@@ -124,7 +140,7 @@ export function useQuizSession(quiz) {
 
   return {
     slots, limitText, answer, running, finished, name, scores, mapData,
-    correctCount, regionStatus, chips, timeLabel, message,
+    correctCount, groupCounts, regionStatus, chips, timeLabel, message,
     load, start, giveUp, onInput, normalizeLimit, leave,
   }
 }

@@ -3,7 +3,7 @@
   "title": "Countries of Europe",
   "description": "Name every country in Europe – each correct answer lights up on the map.",
   "category": "Geography",
-  "defaultSeconds": 900,
+  "defaultSeconds": 600,
   "map": "europe",
   "items": [
     {

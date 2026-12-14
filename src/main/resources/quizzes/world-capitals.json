@@ -1,0 +1,1646 @@
+{
+  "id": "world-capitals",
+  "title": "Capitals of the World",
+  "description": "Name the capital of every country in the world – each correct answer lights up its country on the map.",
+  "category": "Geography",
+  "defaultSeconds": 900,
+  "map": "world",
+  "variantOf": "world-countries",
+  "items": [
+    {
+      "label": "AFG",
+      "answer": "Kabul",
+      "region": "AFG",
+      "groups": [
+        "Asia"
+      ]
+    },
+    {
+      "label": "ALB",
+      "answer": "Tirana",
+      "region": "ALB",
+      "groups": [
+        "Europe"
+      ]
+    },
+    {
+      "label": "DZA",
+      "answer": "Algiers",
+      "region": "DZA",
+      "groups": [
+        "Africa"
+      ]
+    },
+    {
+      "label": "AND",
+      "answer": "Andorra la Vella",
+      "region": "AND",
+      "groups": [
+        "Europe"
+      ]
+    },
+    {
+      "label": "AGO",
+      "answer": "Luanda",
+      "region": "AGO",
+      "groups": [
+        "Africa"
+      ]
+    },
+    {
+      "label": "ATG",
+      "answer": "Saint John's",
+      "aliases": [
+        "St Johns"
+      ],
+      "region": "ATG",
+      "groups": [
+        "North America"
+      ]
+    },
+    {
+      "label": "ARG",
+      "answer": "Buenos Aires",
+      "region": "ARG",
+      "groups": [
+        "South America"
+      ]
+    },
+    {
+      "label": "ARM",
+      "answer": "Yerevan",
+      "region": "ARM",
+      "groups": [
+        "Asia"
+      ]
+    },
+    {
+      "label": "AUS",
+      "answer": "Canberra",
+      "region": "AUS",
+      "groups": [
+        "Oceania"
+      ]
+    },
+    {
+      "label": "AUT",
+      "answer": "Vienna",
+      "region": "AUT",
+      "groups": [
+        "Europe"
+      ]
+    },
+    {
+      "label": "AZE",
+      "answer": "Baku",
+      "region": "AZE",
+      "groups": [
+        "Asia"
+      ]
+    },
+    {
+      "label": "BHS",
+      "answer": "Nassau",
+      "region": "BHS",
+      "groups": [
+        "North America"
+      ]
+    },
+    {
+      "label": "BHR",
+      "answer": "Manama",
+      "region": "BHR",
+      "groups": [
+        "Asia"
+      ]
+    },
+    {
+      "label": "BGD",
+      "answer": "Dhaka",
+      "region": "BGD",
+      "groups": [
+        "Asia"
+      ]
+    },
+    {
+      "label": "BRB",
+      "answer": "Bridgetown",
+      "region": "BRB",
+      "groups": [
+        "North America"
+      ]
+    },
+    {
+      "label": "BLR",
+      "answer": "Minsk",
+      "region": "BLR",
+      "groups": [
+        "Europe"
+      ]
+    },
+    {
+      "label": "BEL",
+      "answer": "Brussels",
+      "region": "BEL",
+      "groups": [
+        "Europe"
+      ]
+    },
+    {
+      "label": "BLZ",
+      "answer": "Belmopan",
+      "region": "BLZ",
+      "groups": [
+        "North America"
+      ]
+    },
+    {
+      "label": "BEN",
+      "answer": "Porto-Novo",
+      "aliases": [
+        "Cotonou"
+      ],
+      "region": "BEN",
+      "groups": [
+        "Africa"
+      ]
+    },
+    {
+      "label": "BTN",
+      "answer": "Thimphu",
+      "region": "BTN",
+      "groups": [
+        "Asia"
+      ]
+    },
+    {
+      "label": "BOL",
+      "answer": "Sucre",
+      "aliases": [
+        "La Paz"
+      ],
+      "region": "BOL",
+      "groups": [
+        "South America"
+      ]
+    },
+    {
+      "label": "BIH",
+      "answer": "Sarajevo",
+      "region": "BIH",
+      "groups": [
+        "Europe"
+      ]
+    },
+    {
+      "label": "BWA",
+      "answer": "Gaborone",
+      "region": "BWA",
+      "groups": [
+        "Africa"
+      ]
+    },
+    {
+      "label": "BRA",
+      "answer": "Brasilia",
+      "region": "BRA",
+      "groups": [
+        "South America"
+      ]
+    },
+    {
+      "label": "BRN",
+      "answer": "Bandar Seri Begawan",
+      "region": "BRN",
+      "groups": [
+        "Asia"
+      ]
+    },
+    {
+      "label": "BGR",
+      "answer": "Sofia",
+      "region": "BGR",
+      "groups": [
+        "Europe"
+      ]
+    },
+    {
+      "label": "BFA",
+      "answer": "Ouagadougou",
+      "region": "BFA",
+      "groups": [
+        "Africa"
+      ]
+    },
+    {
+      "label": "BDI",
+      "answer": "Gitega",
+      "aliases": [
+        "Bujumbura"
+      ],
+      "region": "BDI",
+      "groups": [
+        "Africa"
+      ]
+    },
+    {
+      "label": "KHM",
+      "answer": "Phnom Penh",
+      "region": "KHM",
+      "groups": [
+        "Asia"
+      ]
+    },
+    {
+      "label": "CMR",
+      "answer": "Yaounde",
+      "region": "CMR",
+      "groups": [
+        "Africa"
+      ]
+    },
+    {
+      "label": "CAN",
+      "answer": "Ottawa",
+      "region": "CAN",
+      "groups": [
+        "North America"
+      ]
+    },
+    {
+      "label": "CPV",
+      "answer": "Praia",
+      "region": "CPV",
+      "groups": [
+        "Africa"
+      ]
+    },
+    {
+      "label": "CAF",
+      "answer": "Bangui",
+      "region": "CAF",
+      "groups": [
+        "Africa"
+      ]
+    },
+    {
+      "label": "TCD",
+      "answer": "N'Djamena",
+      "region": "TCD",
+      "groups": [
+        "Africa"
+      ]
+    },
+    {
+      "label": "CHL",
+      "answer": "Santiago",
+      "region": "CHL",
+      "groups": [
+        "South America"
+      ]
+    },
+    {
+      "label": "CHN",
+      "answer": "Beijing",
+      "aliases": [
+        "Peking"
+      ],
+      "region": "CHN",
+      "groups": [
+        "Asia"
+      ]
+    },
+    {
+      "label": "COL",
+      "answer": "Bogota",
+      "region": "COL",
+      "groups": [
+        "South America"
+      ]
+    },
+    {
+      "label": "COM",
+      "answer": "Moroni",
+      "region": "COM",
+      "groups": [
+        "Africa"
+      ]
+    },
+    {
+      "label": "CRI",
+      "answer": "San Jose",
+      "region": "CRI",
+      "groups": [
+        "North America"
+      ]
+    },
+    {
+      "label": "HRV",
+      "answer": "Zagreb",
+      "region": "HRV",
+      "groups": [
+        "Europe"
+      ]
+    },
+    {
+      "label": "CUB",
+      "answer": "Havana",
+      "region": "CUB",
+      "groups": [
+        "North America"
+      ]
+    },
+    {
+      "label": "CYP",
+      "answer": "Nicosia",
+      "region": "CYP",
+      "groups": [
+        "Europe"
+      ]
+    },
+    {
+      "label": "CZE",
+      "answer": "Prague",
+      "region": "CZE",
+      "groups": [
+        "Europe"
+      ]
+    },
+    {
+      "label": "COD",
+      "answer": "Kinshasa",
+      "region": "COD",
+      "groups": [
+        "Africa"
+      ]
+    },
+    {
+      "label": "DNK",
+      "answer": "Copenhagen",
+      "region": "DNK",
+      "groups": [
+        "Europe"
+      ]
+    },
+    {
+      "label": "DJI",
+      "answer": "Djibouti",
+      "region": "DJI",
+      "groups": [
+        "Africa"
+      ]
+    },
+    {
+      "label": "DMA",
+      "answer": "Roseau",
+      "region": "DMA",
+      "groups": [
+        "North America"
+      ]
+    },
+    {
+      "label": "DOM",
+      "answer": "Santo Domingo",
+      "region": "DOM",
+      "groups": [
+        "North America"
+      ]
+    },
+    {
+      "label": "ECU",
+      "answer": "Quito",
+      "region": "ECU",
+      "groups": [
+        "South America"
+      ]
+    },
+    {
+      "label": "EGY",
+      "answer": "Cairo",
+      "region": "EGY",
+      "groups": [
+        "Africa"
+      ]
+    },
+    {
+      "label": "SLV",
+      "answer": "San Salvador",
+      "region": "SLV",
+      "groups": [
+        "North America"
+      ]
+    },
+    {
+      "label": "GNQ",
+      "answer": "Malabo",
+      "aliases": [
+        "Ciudad de la Paz"
+      ],
+      "region": "GNQ",
+      "groups": [
+        "Africa"
+      ]
+    },
+    {
+      "label": "ERI",
+      "answer": "Asmara",
+      "region": "ERI",
+      "groups": [
+        "Africa"
+      ]
+    },
+    {
+      "label": "EST",
+      "answer": "Tallinn",
+      "region": "EST",
+      "groups": [
+        "Europe"
+      ]
+    },
+    {
+      "label": "SWZ",
+      "answer": "Mbabane",
+      "aliases": [
+        "Lobamba"
+      ],
+      "region": "SWZ",
+      "groups": [
+        "Africa"
+      ]
+    },
+    {
+      "label": "ETH",
+      "answer": "Addis Ababa",
+      "region": "ETH",
+      "groups": [
+        "Africa"
+      ]
+    },
+    {
+      "label": "FJI",
+      "answer": "Suva",
+      "region": "FJI",
+      "groups": [
+        "Oceania"
+      ]
+    },
+    {
+      "label": "FIN",
+      "answer": "Helsinki",
+      "region": "FIN",
+      "groups": [
+        "Europe"
+      ]
+    },
+    {
+      "label": "FRA",
+      "answer": "Paris",
+      "region": "FRA",
+      "groups": [
+        "Europe"
+      ]
+    },
+    {
+      "label": "GAB",
+      "answer": "Libreville",
+      "region": "GAB",
+      "groups": [
+        "Africa"
+      ]
+    },
+    {
+      "label": "GMB",
+      "answer": "Banjul",
+      "region": "GMB",
+      "groups": [
+        "Africa"
+      ]
+    },
+    {
+      "label": "GEO",
+      "answer": "Tbilisi",
+      "region": "GEO",
+      "groups": [
+        "Asia"
+      ]
+    },
+    {
+      "label": "DEU",
+      "answer": "Berlin",
+      "region": "DEU",
+      "groups": [
+        "Europe"
+      ]
+    },
+    {
+      "label": "GHA",
+      "answer": "Accra",
+      "region": "GHA",
+      "groups": [
+        "Africa"
+      ]
+    },
+    {
+      "label": "GRC",
+      "answer": "Athens",
+      "region": "GRC",
+      "groups": [
+        "Europe"
+      ]
+    },
+    {
+      "label": "GRD",
+      "answer": "Saint George's",
+      "region": "GRD",
+      "groups": [
+        "North America"
+      ]
+    },
+    {
+      "label": "GTM",
+      "answer": "Guatemala City",
+      "region": "GTM",
+      "groups": [
+        "North America"
+      ]
+    },
+    {
+      "label": "GIN",
+      "answer": "Conakry",
+      "region": "GIN",
+      "groups": [
+        "Africa"
+      ]
+    },
+    {
+      "label": "GNB",
+      "answer": "Bissau",
+      "region": "GNB",
+      "groups": [
+        "Africa"
+      ]
+    },
+    {
+      "label": "GUY",
+      "answer": "Georgetown",
+      "region": "GUY",
+      "groups": [
+        "South America"
+      ]
+    },
+    {
+      "label": "HTI",
+      "answer": "Port-au-Prince",
+      "region": "HTI",
+      "groups": [
+        "North America"
+      ]
+    },
+    {
+      "label": "HND",
+      "answer": "Tegucigalpa",
+      "region": "HND",
+      "groups": [
+        "North America"
+      ]
+    },
+    {
+      "label": "HUN",
+      "answer": "Budapest",
+      "region": "HUN",
+      "groups": [
+        "Europe"
+      ]
+    },
+    {
+      "label": "ISL",
+      "answer": "Reykjavik",
+      "region": "ISL",
+      "groups": [
+        "Europe"
+      ]
+    },
+    {
+      "label": "IND",
+      "answer": "New Delhi",
+      "region": "IND",
+      "groups": [
+        "Asia"
+      ]
+    },
+    {
+      "label": "IDN",
+      "answer": "Jakarta",
+      "region": "IDN",
+      "groups": [
+        "Asia"
+      ]
+    },
+    {
+      "label": "IRN",
+      "answer": "Tehran",
+      "region": "IRN",
+      "groups": [
+        "Asia"
+      ]
+    },
+    {
+      "label": "IRQ",
+      "answer": "Baghdad",
+      "region": "IRQ",
+      "groups": [
+        "Asia"
+      ]
+    },
+    {
+      "label": "IRL",
+      "answer": "Dublin",
+      "region": "IRL",
+      "groups": [
+        "Europe"
+      ]
+    },
+    {
+      "label": "ISR",
+      "answer": "Jerusalem",
+      "region": "ISR",
+      "groups": [
+        "Asia"
+      ]
+    },
+    {
+      "label": "ITA",
+      "answer": "Rome",
+      "region": "ITA",
+      "groups": [
+        "Europe"
+      ]
+    },
+    {
+      "label": "CIV",
+      "answer": "Yamoussoukro",
+      "aliases": [
+        "Abidjan"
+      ],
+      "region": "CIV",
+      "groups": [
+        "Africa"
+      ]
+    },
+    {
+      "label": "JAM",
+      "answer": "Kingston",
+      "region": "JAM",
+      "groups": [
+        "North America"
+      ]
+    },
+    {
+      "label": "JPN",
+      "answer": "Tokyo",
+      "region": "JPN",
+      "groups": [
+        "Asia"
+      ]
+    },
+    {
+      "label": "JOR",
+      "answer": "Amman",
+      "region": "JOR",
+      "groups": [
+        "Asia"
+      ]
+    },
+    {
+      "label": "KAZ",
+      "answer": "Astana",
+      "region": "KAZ",
+      "groups": [
+        "Asia"
+      ]
+    },
+    {
+      "label": "KEN",
+      "answer": "Nairobi",
+      "region": "KEN",
+      "groups": [
+        "Africa"
+      ]
+    },
+    {
+      "label": "KIR",
+      "answer": "Tarawa",
+      "aliases": [
+        "South Tarawa"
+      ],
+      "region": "KIR",
+      "groups": [
+        "Oceania"
+      ]
+    },
+    {
+      "label": "KOS",
+      "answer": "Pristina",
+      "aliases": [
+        "Prishtina"
+      ],
+      "region": "KOS",
+      "groups": [
+        "Europe"
+      ]
+    },
+    {
+      "label": "KWT",
+      "answer": "Kuwait City",
+      "region": "KWT",
+      "groups": [
+        "Asia"
+      ]
+    },
+    {
+      "label": "KGZ",
+      "answer": "Bishkek",
+      "region": "KGZ",
+      "groups": [
+        "Asia"
+      ]
+    },
+    {
+      "label": "LAO",
+      "answer": "Vientiane",
+      "region": "LAO",
+      "groups": [
+        "Asia"
+      ]
+    },
+    {
+      "label": "LVA",
+      "answer": "Riga",
+      "region": "LVA",
+      "groups": [
+        "Europe"
+      ]
+    },
+    {
+      "label": "LBN",
+      "answer": "Beirut",
+      "region": "LBN",
+      "groups": [
+        "Asia"
+      ]
+    },
+    {
+      "label": "LSO",
+      "answer": "Maseru",
+      "region": "LSO",
+      "groups": [
+        "Africa"
+      ]
+    },
+    {
+      "label": "LBR",
+      "answer": "Monrovia",
+      "region": "LBR",
+      "groups": [
+        "Africa"
+      ]
+    },
+    {
+      "label": "LBY",
+      "answer": "Tripoli",
+      "region": "LBY",
+      "groups": [
+        "Africa"
+      ]
+    },
+    {
+      "label": "LIE",
+      "answer": "Vaduz",
+      "region": "LIE",
+      "groups": [
+        "Europe"
+      ]
+    },
+    {
+      "label": "LTU",
+      "answer": "Vilnius",
+      "region": "LTU",
+      "groups": [
+        "Europe"
+      ]
+    },
+    {
+      "label": "LUX",
+      "answer": "Luxembourg City",
+      "region": "LUX",
+      "groups": [
+        "Europe"
+      ]
+    },
+    {
+      "label": "MDG",
+      "answer": "Antananarivo",
+      "region": "MDG",
+      "groups": [
+        "Africa"
+      ]
+    },
+    {
+      "label": "MWI",
+      "answer": "Lilongwe",
+      "region": "MWI",
+      "groups": [
+        "Africa"
+      ]
+    },
+    {
+      "label": "MYS",
+      "answer": "Kuala Lumpur",
+      "region": "MYS",
+      "groups": [
+        "Asia"
+      ]
+    },
+    {
+      "label": "MDV",
+      "answer": "Male",
+      "region": "MDV",
+      "groups": [
+        "Asia"
+      ]
+    },
+    {
+      "label": "MLI",
+      "answer": "Bamako",
+      "region": "MLI",
+      "groups": [
+        "Africa"
+      ]
+    },
+    {
+      "label": "MLT",
+      "answer": "Valletta",
+      "region": "MLT",
+      "groups": [
+        "Europe"
+      ]
+    },
+    {
+      "label": "MHL",
+      "answer": "Majuro",
+      "region": "MHL",
+      "groups": [
+        "Oceania"
+      ]
+    },
+    {
+      "label": "MRT",
+      "answer": "Nouakchott",
+      "region": "MRT",
+      "groups": [
+        "Africa"
+      ]
+    },
+    {
+      "label": "MUS",
+      "answer": "Port Louis",
+      "region": "MUS",
+      "groups": [
+        "Africa"
+      ]
+    },
+    {
+      "label": "MEX",
+      "answer": "Mexico City",
+      "region": "MEX",
+      "groups": [
+        "North America"
+      ]
+    },
+    {
+      "label": "FSM",
+      "answer": "Palikir",
+      "region": "FSM",
+      "groups": [
+        "Oceania"
+      ]
+    },
+    {
+      "label": "MDA",
+      "answer": "Chisinau",
+      "region": "MDA",
+      "groups": [
+        "Europe"
+      ]
+    },
+    {
+      "label": "MCO",
+      "answer": "Monaco",
+      "region": "MCO",
+      "groups": [
+        "Europe"
+      ]
+    },
+    {
+      "label": "MNG",
+      "answer": "Ulaanbaatar",
+      "region": "MNG",
+      "groups": [
+        "Asia"
+      ]
+    },
+    {
+      "label": "MNE",
+      "answer": "Podgorica",
+      "region": "MNE",
+      "groups": [
+        "Europe"
+      ]
+    },
+    {
+      "label": "MAR",
+      "answer": "Rabat",
+      "region": "MAR",
+      "groups": [
+        "Africa"
+      ]
+    },
+    {
+      "label": "MOZ",
+      "answer": "Maputo",
+      "region": "MOZ",
+      "groups": [
+        "Africa"
+      ]
+    },
+    {
+      "label": "MMR",
+      "answer": "Naypyidaw",
+      "aliases": [
+        "Nay Pyi Taw"
+      ],
+      "region": "MMR",
+      "groups": [
+        "Asia"
+      ]
+    },
+    {
+      "label": "NAM",
+      "answer": "Windhoek",
+      "region": "NAM",
+      "groups": [
+        "Africa"
+      ]
+    },
+    {
+      "label": "NRU",
+      "answer": "Yaren",
+      "region": "NRU",
+      "groups": [
+        "Oceania"
+      ]
+    },
+    {
+      "label": "NPL",
+      "answer": "Kathmandu",
+      "region": "NPL",
+      "groups": [
+        "Asia"
+      ]
+    },
+    {
+      "label": "NLD",
+      "answer": "Amsterdam",
+      "region": "NLD",
+      "groups": [
+        "Europe"
+      ]
+    },
+    {
+      "label": "NZL",
+      "answer": "Wellington",
+      "region": "NZL",
+      "groups": [
+        "Oceania"
+      ]
+    },
+    {
+      "label": "NIC",
+      "answer": "Managua",
+      "region": "NIC",
+      "groups": [
+        "North America"
+      ]
+    },
+    {
+      "label": "NER",
+      "answer": "Niamey",
+      "region": "NER",
+      "groups": [
+        "Africa"
+      ]
+    },
+    {
+      "label": "NGA",
+      "answer": "Abuja",
+      "region": "NGA",
+      "groups": [
+        "Africa"
+      ]
+    },
+    {
+      "label": "PRK",
+      "answer": "Pyongyang",
+      "region": "PRK",
+      "groups": [
+        "Asia"
+      ]
+    },
+    {
+      "label": "MKD",
+      "answer": "Skopje",
+      "region": "MKD",
+      "groups": [
+        "Europe"
+      ]
+    },
+    {
+      "label": "NOR",
+      "answer": "Oslo",
+      "region": "NOR",
+      "groups": [
+        "Europe"
+      ]
+    },
+    {
+      "label": "OMN",
+      "answer": "Muscat",
+      "region": "OMN",
+      "groups": [
+        "Asia"
+      ]
+    },
+    {
+      "label": "PAK",
+      "answer": "Islamabad",
+      "region": "PAK",
+      "groups": [
+        "Asia"
+      ]
+    },
+    {
+      "label": "PLW",
+      "answer": "Ngerulmud",
+      "aliases": [
+        "Melekeok"
+      ],
+      "region": "PLW",
+      "groups": [
+        "Oceania"
+      ]
+    },
+    {
+      "label": "PSX",
+      "answer": "Ramallah",
+      "region": "PSX",
+      "groups": [
+        "Asia"
+      ]
+    },
+    {
+      "label": "PAN",
+      "answer": "Panama City",
+      "region": "PAN",
+      "groups": [
+        "North America"
+      ]
+    },
+    {
+      "label": "PNG",
+      "answer": "Port Moresby",
+      "region": "PNG",
+      "groups": [
+        "Oceania"
+      ]
+    },
+    {
+      "label": "PRY",
+      "answer": "Asuncion",
+      "region": "PRY",
+      "groups": [
+        "South America"
+      ]
+    },
+    {
+      "label": "PER",
+      "answer": "Lima",
+      "region": "PER",
+      "groups": [
+        "South America"
+      ]
+    },
+    {
+      "label": "PHL",
+      "answer": "Manila",
+      "region": "PHL",
+      "groups": [
+        "Asia"
+      ]
+    },
+    {
+      "label": "POL",
+      "answer": "Warsaw",
+      "region": "POL",
+      "groups": [
+        "Europe"
+      ]
+    },
+    {
+      "label": "PRT",
+      "answer": "Lisbon",
+      "region": "PRT",
+      "groups": [
+        "Europe"
+      ]
+    },
+    {
+      "label": "QAT",
+      "answer": "Doha",
+      "region": "QAT",
+      "groups": [
+        "Asia"
+      ]
+    },
+    {
+      "label": "COG",
+      "answer": "Brazzaville",
+      "region": "COG",
+      "groups": [
+        "Africa"
+      ]
+    },
+    {
+      "label": "ROU",
+      "answer": "Bucharest",
+      "region": "ROU",
+      "groups": [
+        "Europe"
+      ]
+    },
+    {
+      "label": "RUS",
+      "answer": "Moscow",
+      "region": "RUS",
+      "groups": [
+        "Europe",
+        "Asia"
+      ]
+    },
+    {
+      "label": "RWA",
+      "answer": "Kigali",
+      "region": "RWA",
+      "groups": [
+        "Africa"
+      ]
+    },
+    {
+      "label": "KNA",
+      "answer": "Basseterre",
+      "region": "KNA",
+      "groups": [
+        "North America"
+      ]
+    },
+    {
+      "label": "LCA",
+      "answer": "Castries",
+      "region": "LCA",
+      "groups": [
+        "North America"
+      ]
+    },
+    {
+      "label": "VCT",
+      "answer": "Kingstown",
+      "region": "VCT",
+      "groups": [
+        "North America"
+      ]
+    },
+    {
+      "label": "WSM",
+      "answer": "Apia",
+      "region": "WSM",
+      "groups": [
+        "Oceania"
+      ]
+    },
+    {
+      "label": "SMR",
+      "answer": "San Marino",
+      "region": "SMR",
+      "groups": [
+        "Europe"
+      ]
+    },
+    {
+      "label": "STP",
+      "answer": "Sao Tome",
+      "region": "STP",
+      "groups": [
+        "Africa"
+      ]
+    },
+    {
+      "label": "SAU",
+      "answer": "Riyadh",
+      "region": "SAU",
+      "groups": [
+        "Asia"
+      ]
+    },
+    {
+      "label": "SEN",
+      "answer": "Dakar",
+      "region": "SEN",
+      "groups": [
+        "Africa"
+      ]
+    },
+    {
+      "label": "SRB",
+      "answer": "Belgrade",
+      "region": "SRB",
+      "groups": [
+        "Europe"
+      ]
+    },
+    {
+      "label": "SYC",
+      "answer": "Victoria",
+      "region": "SYC",
+      "groups": [
+        "Africa"
+      ]
+    },
+    {
+      "label": "SLE",
+      "answer": "Freetown",
+      "region": "SLE",
+      "groups": [
+        "Africa"
+      ]
+    },
+    {
+      "label": "SGP",
+      "answer": "Singapore",
+      "region": "SGP",
+      "groups": [
+        "Asia"
+      ]
+    },
+    {
+      "label": "SVK",
+      "answer": "Bratislava",
+      "region": "SVK",
+      "groups": [
+        "Europe"
+      ]
+    },
+    {
+      "label": "SVN",
+      "answer": "Ljubljana",
+      "region": "SVN",
+      "groups": [
+        "Europe"
+      ]
+    },
+    {
+      "label": "SLB",
+      "answer": "Honiara",
+      "region": "SLB",
+      "groups": [
+        "Oceania"
+      ]
+    },
+    {
+      "label": "SOM",
+      "answer": "Mogadishu",
+      "region": "SOM",
+      "groups": [
+        "Africa"
+      ]
+    },
+    {
+      "label": "ZAF",
+      "answer": "Pretoria",
+      "aliases": [
+        "Cape Town",
+        "Bloemfontein"
+      ],
+      "region": "ZAF",
+      "groups": [
+        "Africa"
+      ]
+    },
+    {
+      "label": "KOR",
+      "answer": "Seoul",
+      "region": "KOR",
+      "groups": [
+        "Asia"
+      ]
+    },
+    {
+      "label": "SDS",
+      "answer": "Juba",
+      "region": "SDS",
+      "groups": [
+        "Africa"
+      ]
+    },
+    {
+      "label": "ESP",
+      "answer": "Madrid",
+      "region": "ESP",
+      "groups": [
+        "Europe"
+      ]
+    },
+    {
+      "label": "LKA",
+      "answer": "Sri Jayawardenepura Kotte",
+      "aliases": [
+        "Kotte",
+        "Colombo"
+      ],
+      "region": "LKA",
+      "groups": [
+        "Asia"
+      ]
+    },
+    {
+      "label": "SDN",
+      "answer": "Khartoum",
+      "region": "SDN",
+      "groups": [
+        "Africa"
+      ]
+    },
+    {
+      "label": "SUR",
+      "answer": "Paramaribo",
+      "region": "SUR",
+      "groups": [
+        "South America"
+      ]
+    },
+    {
+      "label": "SWE",
+      "answer": "Stockholm",
+      "region": "SWE",
+      "groups": [
+        "Europe"
+      ]
+    },
+    {
+      "label": "CHE",
+      "answer": "Bern",
+      "region": "CHE",
+      "groups": [
+        "Europe"
+      ]
+    },
+    {
+      "label": "SYR",
+      "answer": "Damascus",
+      "region": "SYR",
+      "groups": [
+        "Asia"
+      ]
+    },
+    {
+      "label": "TWN",
+      "answer": "Taipei",
+      "region": "TWN",
+      "groups": [
+        "Asia"
+      ]
+    },
+    {
+      "label": "TJK",
+      "answer": "Dushanbe",
+      "region": "TJK",
+      "groups": [
+        "Asia"
+      ]
+    },
+    {
+      "label": "TZA",
+      "answer": "Dodoma",
+      "aliases": [
+        "Dar es Salaam"
+      ],
+      "region": "TZA",
+      "groups": [
+        "Africa"
+      ]
+    },
+    {
+      "label": "THA",
+      "answer": "Bangkok",
+      "region": "THA",
+      "groups": [
+        "Asia"
+      ]
+    },
+    {
+      "label": "TLS",
+      "answer": "Dili",
+      "region": "TLS",
+      "groups": [
+        "Asia"
+      ]
+    },
+    {
+      "label": "TGO",
+      "answer": "Lome",
+      "region": "TGO",
+      "groups": [
+        "Africa"
+      ]
+    },
+    {
+      "label": "TON",
+      "answer": "Nuku'alofa",
+      "region": "TON",
+      "groups": [
+        "Oceania"
+      ]
+    },
+    {
+      "label": "TTO",
+      "answer": "Port of Spain",
+      "region": "TTO",
+      "groups": [
+        "North America"
+      ]
+    },
+    {
+      "label": "TUN",
+      "answer": "Tunis",
+      "region": "TUN",
+      "groups": [
+        "Africa"
+      ]
+    },
+    {
+      "label": "TUR",
+      "answer": "Ankara",
+      "region": "TUR",
+      "groups": [
+        "Europe",
+        "Asia"
+      ]
+    },
+    {
+      "label": "TKM",
+      "answer": "Ashgabat",
+      "region": "TKM",
+      "groups": [
+        "Asia"
+      ]
+    },
+    {
+      "label": "TUV",
+      "answer": "Funafuti",
+      "region": "TUV",
+      "groups": [
+        "Oceania"
+      ]
+    },
+    {
+      "label": "UGA",
+      "answer": "Kampala",
+      "region": "UGA",
+      "groups": [
+        "Africa"
+      ]
+    },
+    {
+      "label": "UKR",
+      "answer": "Kyiv",
+      "aliases": [
+        "Kiev"
+      ],
+      "region": "UKR",
+      "groups": [
+        "Europe"
+      ]
+    },
+    {
+      "label": "ARE",
+      "answer": "Abu Dhabi",
+      "region": "ARE",
+      "groups": [
+        "Asia"
+      ]
+    },
+    {
+      "label": "GBR",
+      "answer": "London",
+      "region": "GBR",
+      "groups": [
+        "Europe"
+      ]
+    },
+    {
+      "label": "USA",
+      "answer": "Washington, D.C.",
+      "aliases": [
+        "Washington",
+        "Washington DC"
+      ],
+      "region": "USA",
+      "groups": [
+        "North America"
+      ]
+    },
+    {
+      "label": "URY",
+      "answer": "Montevideo",
+      "region": "URY",
+      "groups": [
+        "South America"
+      ]
+    },
+    {
+      "label": "UZB",
+      "answer": "Tashkent",
+      "region": "UZB",
+      "groups": [
+        "Asia"
+      ]
+    },
+    {
+      "label": "VUT",
+      "answer": "Port Vila",
+      "region": "VUT",
+      "groups": [
+        "Oceania"
+      ]
+    },
+    {
+      "label": "VAT",
+      "answer": "Vatican City",
+      "region": "VAT",
+      "groups": [
+        "Europe"
+      ]
+    },
+    {
+      "label": "VEN",
+      "answer": "Caracas",
+      "region": "VEN",
+      "groups": [
+        "South America"
+      ]
+    },
+    {
+      "label": "VNM",
+      "answer": "Hanoi",
+      "region": "VNM",
+      "groups": [
+        "Asia"
+      ]
+    },
+    {
+      "label": "YEM",
+      "answer": "Sana'a",
+      "aliases": [
+        "Sanaa"
+      ],
+      "region": "YEM",
+      "groups": [
+        "Asia"
+      ]
+    },
+    {
+      "label": "ZMB",
+      "answer": "Lusaka",
+      "region": "ZMB",
+      "groups": [
+        "Africa"
+      ]
+    },
+    {
+      "label": "ZWE",
+      "answer": "Harare",
+      "region": "ZWE",
+      "groups": [
+        "Africa"
+      ]
+    }
+  ]
+}

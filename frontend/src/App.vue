@@ -9,19 +9,20 @@ const quizzes = ref([])
 const category = ref(null)   // selected category name
 const quiz = ref(null)       // selected quiz summary
 
+const listed = computed(() => quizzes.value.filter(q => !q.variantOf))
 const categories = computed(() => {
   const counts = {}
-  for (const q of quizzes.value) counts[q.category] = (counts[q.category] || 0) + 1
+  for (const q of listed.value) counts[q.category] = (counts[q.category] || 0) + 1
   return Object.entries(counts).map(([name, count]) => ({ name, count }))
 })
-const categoryQuizzes = computed(() => quizzes.value.filter(q => q.category === category.value))
+const categoryQuizzes = computed(() => listed.value.filter(q => q.category === category.value))
 
 onMounted(async () => { quizzes.value = await listQuizzes() })
 </script>
 
 <template>
   <main>
-    <QuizView v-if="quiz" :key="quiz.id" :quiz="quiz" :category="category" @back="quiz = null" />
+    <QuizView v-if="quiz" :key="quiz.id" :quiz="quiz" :quizzes="quizzes" :category="category" @back="quiz = null" />
     <template v-else>
       <h1>Quizzes</h1>
       <CategoryPicker v-if="!category" :categories="categories" @select="category = $event" />

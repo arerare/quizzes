@@ -30,12 +30,27 @@ button.giveup { background: #555; }
 .map { display: block; width: 100%; }
 .map path, .map circle { stroke: #1b1b1b; stroke-width: 0.6; fill-rule: evenodd; }
 .map .context { fill: #3a3a3a; }
+.map .inset-bg { fill: #16303f; }
+.map .inset-frame { fill: none; stroke: #9fb4c2; stroke-width: 1.5; pointer-events: none; }
 .region path, .region circle { fill: #8a8a8a; }
 .region.correct path, .region.correct circle { fill: #2fb84f; }
+.region.late path, .region.late circle { fill: #e08a2c; }
 .region.missed path, .region.missed circle { fill: #c43c3c; }
 .region circle { stroke: #fff; stroke-width: 1; }
 .chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0; }
 .chip { padding: 4px 10px; border-radius: 12px; font-size: 0.95rem; }
 .chip.correct { background: #1e6b2f; }
+.chip.late { background: #a85f10; }
 .chip.missed { background: #7a1f1f; }
 .scores li { margin: 4px 0; }
+.mode { display: flex; gap: 8px; margin-bottom: 16px; }
+.mode button { background: #555; }
+.mode button.active { background: #da291c; }
+.prompt { font-size: 1.6rem; font-weight: bold; color: #fbe122; }
+.map.clickable .region:not(.correct):not(.late):not(.missed) { cursor: pointer; }
+.map.clickable .region:not(.correct):not(.late):not(.missed):hover path,
+.map.clickable .region:not(.correct):not(.late):not(.missed):hover circle { fill: #b0b0b0; }
+.region.wrong path, .region.wrong circle { fill: #fbe122 !important; }
+.groups { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; }
+.group { background: #2c2c2c; padding: 4px 10px; border-radius: 12px; font-size: 0.95rem; }
+.group.done { background: #1e6b2f; }

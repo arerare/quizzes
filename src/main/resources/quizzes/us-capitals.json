@@ -1,0 +1,264 @@
+{
+  "id": "us-capitals",
+  "title": "US state capitals",
+  "description": "Name the capital of all 50 states – each correct answer lights up its state on the map.",
+  "category": "Geography",
+  "defaultSeconds": 600,
+  "map": "us-states",
+  "variantOf": "us-states",
+  "items": [
+    {
+      "label": "AL",
+      "answer": "Montgomery",
+      "region": "AL"
+    },
+    {
+      "label": "AK",
+      "answer": "Juneau",
+      "region": "AK"
+    },
+    {
+      "label": "AZ",
+      "answer": "Phoenix",
+      "region": "AZ"
+    },
+    {
+      "label": "AR",
+      "answer": "Little Rock",
+      "region": "AR"
+    },
+    {
+      "label": "CA",
+      "answer": "Sacramento",
+      "region": "CA"
+    },
+    {
+      "label": "CO",
+      "answer": "Denver",
+      "region": "CO"
+    },
+    {
+      "label": "CT",
+      "answer": "Hartford",
+      "region": "CT"
+    },
+    {
+      "label": "DE",
+      "answer": "Dover",
+      "region": "DE"
+    },
+    {
+      "label": "FL",
+      "answer": "Tallahassee",
+      "region": "FL"
+    },
+    {
+      "label": "GA",
+      "answer": "Atlanta",
+      "region": "GA"
+    },
+    {
+      "label": "HI",
+      "answer": "Honolulu",
+      "region": "HI"
+    },
+    {
+      "label": "ID",
+      "answer": "Boise",
+      "region": "ID"
+    },
+    {
+      "label": "IL",
+      "answer": "Springfield",
+      "region": "IL"
+    },
+    {
+      "label": "IN",
+      "answer": "Indianapolis",
+      "region": "IN"
+    },
+    {
+      "label": "IA",
+      "answer": "Des Moines",
+      "region": "IA"
+    },
+    {
+      "label": "KS",
+      "answer": "Topeka",
+      "region": "KS"
+    },
+    {
+      "label": "KY",
+      "answer": "Frankfort",
+      "region": "KY"
+    },
+    {
+      "label": "LA",
+      "answer": "Baton Rouge",
+      "region": "LA"
+    },
+    {
+      "label": "ME",
+      "answer": "Augusta",
+      "region": "ME"
+    },
+    {
+      "label": "MD",
+      "answer": "Annapolis",
+      "region": "MD"
+    },
+    {
+      "label": "MA",
+      "answer": "Boston",
+      "region": "MA"
+    },
+    {
+      "label": "MI",
+      "answer": "Lansing",
+      "region": "MI"
+    },
+    {
+      "label": "MN",
+      "answer": "Saint Paul",
+      "aliases": [
+        "St Paul"
+      ],
+      "region": "MN"
+    },
+    {
+      "label": "MS",
+      "answer": "Jackson",
+      "region": "MS"
+    },
+    {
+      "label": "MO",
+      "answer": "Jefferson City",
+      "region": "MO"
+    },
+    {
+      "label": "MT",
+      "answer": "Helena",
+      "region": "MT"
+    },
+    {
+      "label": "NE",
+      "answer": "Lincoln",
+      "region": "NE"
+    },
+    {
+      "label": "NV",
+      "answer": "Carson City",
+      "region": "NV"
+    },
+    {
+      "label": "NH",
+      "answer": "Concord",
+      "region": "NH"
+    },
+    {
+      "label": "NJ",
+      "answer": "Trenton",
+      "region": "NJ"
+    },
+    {
+      "label": "NM",
+      "answer": "Santa Fe",
+      "region": "NM"
+    },
+    {
+      "label": "NY",
+      "answer": "Albany",
+      "region": "NY"
+    },
+    {
+      "label": "NC",
+      "answer": "Raleigh",
+      "region": "NC"
+    },
+    {
+      "label": "ND",
+      "answer": "Bismarck",
+      "region": "ND"
+    },
+    {
+      "label": "OH",
+      "answer": "Columbus",
+      "region": "OH"
+    },
+    {
+      "label": "OK",
+      "answer": "Oklahoma City",
+      "region": "OK"
+    },
+    {
+      "label": "OR",
+      "answer": "Salem",
+      "region": "OR"
+    },
+    {
+      "label": "PA",
+      "answer": "Harrisburg",
+      "region": "PA"
+    },
+    {
+      "label": "RI",
+      "answer": "Providence",
+      "region": "RI"
+    },
+    {
+      "label": "SC",
+      "answer": "Columbia",
+      "region": "SC"
+    },
+    {
+      "label": "SD",
+      "answer": "Pierre",
+      "region": "SD"
+    },
+    {
+      "label": "TN",
+      "answer": "Nashville",
+      "region": "TN"
+    },
+    {
+      "label": "TX",
+      "answer": "Austin",
+      "region": "TX"
+    },
+    {
+      "label": "UT",
+      "answer": "Salt Lake City",
+      "region": "UT"
+    },
+    {
+      "label": "VT",
+      "answer": "Montpelier",
+      "region": "VT"
+    },
+    {
+      "label": "VA",
+      "answer": "Richmond",
+      "region": "VA"
+    },
+    {
+      "label": "WA",
+      "answer": "Olympia",
+      "region": "WA"
+    },
+    {
+      "label": "WV",
+      "answer": "Charleston",
+      "region": "WV"
+    },
+    {
+      "label": "WI",
+      "answer": "Madison",
+      "region": "WI"
+    },
+    {
+      "label": "WY",
+      "answer": "Cheyenne",
+      "region": "WY"
+    }
+  ]
+}

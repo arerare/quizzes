@@ -38,7 +38,7 @@ class QuizControllerTests @Autowired constructor(
     @Test
     fun `every map quiz matches the regions in its map file`() {
         val mapQuizzes = repository.all().filter { it.map != null }
-        assertEquals(8, mapQuizzes.size)
+        assertEquals(16, mapQuizzes.size)
         for (q in mapQuizzes) {
             val file = java.io.File("frontend/public/maps/${q.map}.json")
             val regions: Set<String> = mapper.readTree(file).get("regions").values().map { node -> node.get("id").asString() }.toSet()
