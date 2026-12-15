@@ -1,0 +1,12 @@
+spring:
+  config.activate.on-profile: local
+  datasource:
+    url: jdbc:postgresql://localhost:5433/quizzes
+    username: quizzes
+    password: quizzes
+    driver-class-name: org.postgresql.Driver
+  liquibase:
+    contexts: local, production
+
+server:
+  port: 8087

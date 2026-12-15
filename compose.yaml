@@ -4,9 +4,13 @@ services:
     ports:
       - "8087:8080"
     environment:
-      SPRING_DATASOURCE_URL: jdbc:postgresql://postgres:5432/quizzes
-      SPRING_DATASOURCE_USERNAME: quizzes
-      SPRING_DATASOURCE_PASSWORD: quizzes
+      # Same setup as Railway: production profile + Postgres connection via PG* variables
+      SPRING_PROFILES_ACTIVE: production
+      PGHOST: postgres
+      PGPORT: 5432
+      PGDATABASE: quizzes
+      PGUSER: quizzes
+      PGPASSWORD: quizzes
     depends_on:
       postgres:
         condition: service_healthy
@@ -19,7 +23,7 @@ services:
       POSTGRES_USER: quizzes
       POSTGRES_PASSWORD: quizzes
     ports:
-      - "5432:5432"
+      - "5433:5432" # 5432 is taken by brettspill's Postgres
     volumes:
       - pgdata:/var/lib/postgresql/data
     healthcheck:

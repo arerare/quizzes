@@ -1,0 +1,15 @@
+spring:
+  config.activate.on-profile: production
+  datasource:
+    url: jdbc:postgresql://${PGHOST}:${PGPORT}/${PGDATABASE}
+    username: ${PGUSER}
+    password: ${PGPASSWORD}
+    driver-class-name: org.postgresql.Driver
+  liquibase:
+    contexts: production
+
+server:
+  request:
+    header:
+      forwarded:
+        strategy: framework

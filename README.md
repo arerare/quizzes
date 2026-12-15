@@ -2,15 +2,31 @@
 
 Spring Boot (Kotlin) backend + Vue 3 (Vite) frontend.
 
-## Run
+## Run locally
 ```
-cd frontend && npm install && npm run build   # outputs to src/main/resources/static
-cd .. && ./gradlew bootRun                    # http://localhost:8080
+docker compose up -d postgres        # Postgres on localhost:5433 (5432 is left free for brettspill)
+./gradlew bootRun                    # backend, `local` profile → http://localhost:8087
+cd frontend && npm install && npm run dev   # Vite dev server (proxies /api to :8087)
 ```
-Or with Docker (builds frontend and backend, no local toolchain needed): `docker compose up -d --build` → http://localhost:8080 (`docker compose down` to stop).
+In IntelliJ, use the shared run configurations in `.run/`: **QuizzesApplication (local)** (backend, `local` profile) and **frontend dev** (`npm install` + `npm run dev`).
+Set `API_URL` to point the dev server's `/api` proxy elsewhere.
 
-Frontend dev server: `cd frontend && npm run dev` (proxies `/api` to :8080; set `API_URL=http://localhost:8087` when the backend runs from IntelliJ).
-The shared IntelliJ run configuration `QuizzesApplication` activates the `local` Spring profile (`application-local.properties`), so it serves on port 8087; `bootRun` and Docker stay on 8080.
+Full stack in Docker (same image and `production` profile as Railway): `docker compose up -d --build` → http://localhost:8087.
+
+### Profiles
+- `application.yaml`: shared settings (port `${PORT:8080}`, Liquibase changelog). No datasource: a profile is required.
+- `local` (`application-local.yaml`): Postgres from `compose.yaml` on :5433, port 8087, Liquibase contexts `local, production`.
+- `production` (`application-production.yaml`): datasource from `PGHOST`/`PGPORT`/`PGDATABASE`/`PGUSER`/`PGPASSWORD`, Liquibase context `production`.
+- Tests use in-memory H2 (`src/test/resources/application.properties`); Liquibase runs there too.
+
+### Database migrations
+Schema is managed by Liquibase: `src/main/resources/db/changelog/db.changelog-master.xml` includes the files in `migrations/`.
+Add a new numbered file (e.g. `002-...xml`) and include it; never edit a changeset that has run. Use `context="local"` for dev-only seed data.
+
+## Deployment (Railway)
+One service built from the root `Dockerfile` (frontend bundled into the Spring Boot jar) plus a Railway Postgres.
+Service variables: `SPRING_PROFILES_ACTIVE=production` and `PGHOST`/`PGPORT`/`PGDATABASE`/`PGUSER`/`PGPASSWORD` referenced from the Postgres service
+(e.g. `PGHOST=${{Postgres.PGHOST}}`). Railway's `PORT` is picked up automatically. Liquibase migrates on startup.
 
 ## Adding a quiz
 Drop a JSON file (comments below are illustrative; real JSON has none) in `src/main/resources/quizzes/` and restart the backend. No code changes needed.
@@ -30,7 +46,7 @@ Drop a JSON file (comments below are illustrative; real JSON has none) in `src/m
 ```
 The time limit is edited as `mm:ss` in the UI (`defaultSeconds` is in seconds).
 Answers are matched ignoring case, accents, spaces and punctuation. Startup fails with a clear message
-on duplicate ids, empty quizzes, or duplicate answers/aliases within a quiz. Highscores are kept per quiz (top 10) in PostgreSQL (`docker compose up -d postgres`; defaults in `application.properties`, override with `SPRING_DATASOURCE_*`). Tests use in-memory H2.
+on duplicate ids, empty quizzes, or duplicate answers/aliases within a quiz. Highscores are kept per quiz (top 10) in PostgreSQL (see Profiles above).
 
 Items may also have `"groups": ["Europe", "Asia"]`; the typing view then shows a found/total counter per group (an item counts in every group it lists). The world quiz uses this for continents.
 

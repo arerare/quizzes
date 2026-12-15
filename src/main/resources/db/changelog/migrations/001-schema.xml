@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+            http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-latest.xsd">
+
+    <!-- Preconditions: databases that were created by the old schema.sql already have these; just mark them as run. -->
+    <changeSet id="001-create-highscore" author="arefv">
+        <preConditions onFail="MARK_RAN">
+            <not><tableExists tableName="highscore"/></not>
+        </preConditions>
+        <createTable tableName="highscore">
+            <column name="id" type="BIGINT" autoIncrement="true">
+                <constraints primaryKey="true" nullable="false"/>
+            </column>
+            <column name="quiz_id" type="VARCHAR(100)">
+                <constraints nullable="false"/>
+            </column>
+            <column name="name" type="VARCHAR(20)">
+                <constraints nullable="false"/>
+            </column>
+            <column name="correct" type="INT">
+                <constraints nullable="false"/>
+            </column>
+            <column name="total" type="INT">
+                <constraints nullable="false"/>
+            </column>
+            <column name="seconds" type="INT">
+                <constraints nullable="false"/>
+            </column>
+            <column name="created_at" type="TIMESTAMP" defaultValueComputed="CURRENT_TIMESTAMP">
+                <constraints nullable="false"/>
+            </column>
+        </createTable>
+    </changeSet>
+
+    <changeSet id="001-create-highscore-index" author="arefv">
+        <preConditions onFail="MARK_RAN">
+            <not><indexExists tableName="highscore" indexName="idx_highscore_quiz"/></not>
+        </preConditions>
+        <createIndex tableName="highscore" indexName="idx_highscore_quiz">
+            <column name="quiz_id"/>
+            <column name="correct" descending="true"/>
+            <column name="seconds"/>
+        </createIndex>
+    </changeSet>
+
+</databaseChangeLog>

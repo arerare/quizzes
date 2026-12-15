@@ -1,0 +1,8 @@
+server:
+  port: ${PORT:8080}
+
+spring:
+  application:
+    name: quizzes
+  liquibase:
+    change-log: classpath:db/changelog/db.changelog-master.xml
